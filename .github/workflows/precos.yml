@@ -22,7 +22,7 @@ jobs:
     timeout-minutes: 40
     environment:
       name: github-pages
-      url: ${{ steps.site.outputs.page_url }}
+      url: ${{ steps.site.outputs.page_url || steps.site2.outputs.page_url }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v4
@@ -59,4 +59,11 @@ jobs:
         with:
           path: _site
       - id: site
+        uses: actions/deploy-pages@v4
+        continue-on-error: true # às vezes o GitHub engasga aqui; a segunda tentativa resolve
+      - name: Esperar um pouco e tentar de novo
+        if: steps.site.outcome == 'failure'
+        run: sleep 45
+      - id: site2
+        if: steps.site.outcome == 'failure'
         uses: actions/deploy-pages@v4
