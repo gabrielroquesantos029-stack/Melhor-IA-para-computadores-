@@ -32,6 +32,11 @@ jobs:
         if: github.event_name != 'push'
         env:
           SITE_URL: https://github.com/${{ github.repository }}
+          ML_CLIENT_ID: ${{ secrets.ML_CLIENT_ID }}
+          ML_CLIENT_SECRET: ${{ secrets.ML_CLIENT_SECRET }}
+          ALI_APP_KEY: ${{ secrets.ALI_APP_KEY }}
+          ALI_APP_SECRET: ${{ secrets.ALI_APP_SECRET }}
+          ALI_TRACKING_ID: ${{ secrets.ALI_TRACKING_ID }}
         run: node robo/atualizar.mjs
       - name: Guardar os preços novos
         if: github.event_name != 'push'
