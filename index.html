@@ -24,9 +24,9 @@ h1,h2,h3,p,ul{margin:0;padding:0}
 :focus-visible{outline:2px solid var(--sky);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
-#gform{padding:10px 4px 4px}
-#gform fieldset{border:0;margin:0 0 18px;padding:0}
-#gform legend,#gform .lg{font-weight:700;font-size:15px;padding:0;margin-bottom:7px;display:block}
+#pform{padding:10px 4px 4px}#gform{padding:10px 4px 4px}
+#gform fieldset,#pform fieldset{border:0;margin:0 0 18px;padding:0}
+#gform legend,#gform .lg,#pform legend,#pform .lg{font-weight:700;font-size:15px;padding:0;margin-bottom:7px;display:block}
 .money{display:flex;align-items:center;gap:8px;background:rgba(0,0,0,.35);border:1px solid var(--line);border-radius:11px;padding:0 14px}
 .money span{color:var(--mute);font-weight:600}.money input{flex:1;background:none;border:0;outline:0;font-size:26px;font-weight:800;padding:8px 0;font-variant-numeric:tabular-nums}
 .money:focus-within{border-color:var(--sky)}
@@ -38,9 +38,9 @@ h1,h2,h3,p,ul{margin:0;padding:0}
 .chip input:hover+span{border-color:var(--sky)}.chip input:checked+span{background:#fff;color:#10131a;border-color:#fff}
 .chip input:focus-visible+span{outline:2px solid var(--sky);outline-offset:2px}
 .tick{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.35;margin-bottom:16px;cursor:pointer}.tick input{width:20px;height:20px;margin:0;flex:none;accent-color:var(--sky)}
-#gform .go{width:100%;min-height:50px;border:0;border-radius:11px;background:var(--sky);color:#07121b;font-weight:800;font-size:17px;cursor:pointer}
-#gform .go:hover{background:#b5e2ff}
-#gmsg{font-size:14px;color:var(--mute);margin-top:12px}#gmsg b{color:var(--yel)}
+#gform .go,#pform .go{width:100%;min-height:50px;border:0;border-radius:11px;background:var(--sky);color:#07121b;font-weight:800;font-size:17px;cursor:pointer}
+#gform .go:hover,#pform .go:hover{background:#b5e2ff}
+#gmsg,#pmsg{font-size:14px;color:var(--mute);margin-top:12px}#gmsg b,#pmsg b{color:var(--yel)}
 .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.acts button{min-height:44px;padding:8px 14px;border-radius:10px;border:1px solid var(--sky);background:none;color:var(--sky);font-weight:700;cursor:pointer}
 
 .sec{margin-top:9px}.sec h2{font-size:14px;line-height:1.2;font-weight:700;color:var(--mute);padding:0 4px 4px}
@@ -117,8 +117,10 @@ h1,h2,h3,p,ul{margin:0;padding:0}
 #cust input,#cust select{width:100%;background:rgba(0,0,0,.4);border:1px solid var(--line);border-radius:8px;padding:8px;font-size:16px;min-height:40px;margin-top:2px}
 #cust .chk{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;font-size:13px;color:var(--mute)}#cust .chk label{display:flex;gap:6px;align-items:center;color:var(--ink)}#cust .chk input{width:20px;min-height:20px;margin:0;accent-color:#8fd3ff}
 .ini #top,.ini #views,.ini #tabs,.ini #pins,.ini #st4{visibility:hidden}
-#inicio{position:fixed;inset:0;z-index:5;overflow:auto;display:grid;padding:24px 20px 96px;pointer-events:none}#iniCard{pointer-events:auto;margin:auto;width:min(860px,100%);padding:26px 30px 14px;border-radius:22px;background:rgba(5,12,22,.86);border:1px solid rgba(143,211,255,.3)}
-#iniCard h1{font-size:clamp(30px,4vw,44px);font-weight:800;line-height:1.05}#iniCard>p{font-size:17px;color:#b4c5d8;margin:6px 0 6px}#iniAlt{display:flex;flex-wrap:wrap;justify-content:center;gap:0 24px;margin-top:4px}
+#pTudo{font-size:14px;min-height:32px;margin-left:8px}.rng{width:100%;margin:10px 0 0;height:28px;accent-color:var(--sky)}
+.cartao{position:fixed;inset:0;z-index:5;overflow:auto;display:grid;padding:24px 20px 96px;pointer-events:none}.cart{pointer-events:auto;margin:auto;width:min(860px,100%);padding:26px 30px 14px;border-radius:22px;background:rgba(5,12,22,.86);border:1px solid rgba(143,211,255,.3)}
+.cart h1{font-size:clamp(30px,4vw,44px);font-weight:800;line-height:1.05}.cart>p{font-size:17px;color:#b4c5d8;margin:6px 0 6px}.alt{display:flex;flex-wrap:wrap;justify-content:center;gap:0 24px;margin-top:4px}
+@media(min-width:900px){#pform{display:grid;grid-template-columns:1fr 1fr;gap:0 34px}#pform .dir{grid-column:2;grid-row:1/4}#pform>.go,#pmsg{grid-column:1/-1}}
 @media(min-width:900px){#iniForm #gform{display:grid;grid-template-columns:1fr 1fr;gap:0 34px}#iniForm #gform>.go,#iniForm #gmsg,#iniForm #g-ubox{grid-column:1/-1}#iniForm #g-gbox{grid-row:1/4;grid-column:2}#iniForm #g-gbox[hidden]{display:none}}
 #vozBox{position:fixed;z-index:6;left:22px;bottom:18px;display:flex;align-items:flex-end;gap:12px;pointer-events:none}#vozBox>*{pointer-events:auto}
 #voz{position:relative;display:flex;align-items:center;gap:10px;min-height:52px;padding:0 18px 0 13px;border-radius:27px;border:1.5px solid var(--sky);background:rgba(4,14,24,.86);color:var(--sky);font-weight:700;font-size:16px;cursor:pointer}#voz:hover{background:rgba(20,52,78,.95)}#voz[aria-pressed=true]{background:var(--sky);color:#07121b}
@@ -131,7 +133,7 @@ h1,h2,h3,p,ul{margin:0;padding:0}
 @media(max-width:899px){
  .side{left:0!important;right:0!important;top:auto;bottom:0;width:auto!important;max-height:86dvh;border-radius:18px 18px 0 0}
  #top{padding:12px 16px}#top h1{font-size:21px}#sum b{font-size:19px}#sum span{font-size:13px}.tops{gap:0 14px}.lk{font-size:14px;min-height:44px}
- #inicio{padding:14px 12px 84px}#iniCard{padding:18px 16px 8px}.ini #vozBox{bottom:14px}#vozBox{left:14px;bottom:154px}#voz span{display:none}#voz{padding:0;width:52px;justify-content:center}.hero #vozBox{bottom:auto;top:8px;left:10px;flex-direction:column;align-items:flex-start}.hero #voz{min-height:46px;width:46px}.hero #vPain{bottom:auto;top:56px}#tabs{top:auto;bottom:100px}#tabs button{min-height:44px}#views{bottom:8px;gap:0 16px;padding:0 10px}#views button{min-height:44px;font-size:14px}#st4{top:92px;bottom:auto}
+ .cartao{padding:14px 12px 84px}.cart{padding:18px 16px 8px}.ini #vozBox{bottom:14px}#vozBox{left:14px;bottom:154px}#voz span{display:none}#voz{padding:0;width:52px;justify-content:center}.hero #vozBox{bottom:auto;top:8px;left:10px;flex-direction:column;align-items:flex-start}.hero #voz{min-height:46px;width:46px}.hero #vPain{bottom:auto;top:56px}#tabs{top:auto;bottom:100px}#tabs button{min-height:44px}#views{bottom:8px;gap:0 16px;padding:0 10px}#views button{min-height:44px;font-size:14px}#st4{top:92px;bottom:auto}
  #holo{grid-template:auto minmax(0,1fr) auto auto/1fr 1fr;padding:10px 14px 12px}#hh{padding:0 40px}#hx{right:10px;top:4px}#hx span{display:none}#hmid{grid-row:2;grid-column:1/-1}
  .fcol{grid-row:3;padding:4px 0 8px;gap:6px;justify-content:flex-start}#fl{text-align:left;padding-right:8px}.fc small{font-size:13px}.fc b{font-size:16px}
  .hv{width:48px;height:48px;top:40%;margin-top:-24px}#hprev{left:8px}#hnext{right:8px}#dock{grid-row:4}#pick{padding:0 16px}
@@ -155,7 +157,7 @@ h1,h2,h3,p,ul{margin:0;padding:0}
 <form id="gform" hidden>
 <fieldset><label class="lg" for="g-bud">Quanto você quer gastar?</label><div class="money"><span>R$</span><input id="g-bud" type="number" placeholder="0" inputmode="numeric" min="0" step="1"></div><input id="g-rng" type="range" min="1000" max="20000" step="100" aria-label="Orçamento"><div class="ends"><span>R$ 1.000</span><span>R$ 20.000</span></div></fieldset>
 <fieldset><legend>Para que é o PC?</legend><div class="chips" id="g-use"></div></fieldset>
-<div id="g-gbox"><fieldset><legend>Quais jogos?</legend><div class="chips" id="g-games"></div></fieldset><fieldset><legend>Em que tela?</legend><div class="chips" id="g-res"></div></fieldset></div>
+<div id="g-gbox"><fieldset><legend>Quais jogos?</legend><div class="chips" id="g-games"></div></fieldset></div>
 <fieldset id="g-modebox"><legend>Como começar?</legend><div class="chips" id="g-mode"></div></fieldset>
 <div id="g-ubox"><label class="tick"><input type="checkbox" id="g-used"><span>Aceito placa de vídeo usada, que sai mais barata</span></label></div>
 <button class="go" type="submit">Montar esse PC</button><div id="gmsg" aria-live="polite"></div>
@@ -170,9 +172,16 @@ h1,h2,h3,p,ul{margin:0;padding:0}
 <section id="buy"><h3>Onde comprar</h3><button type="button" id="liveAll">Buscar todos os preços agora</button><p id="livehint" role="status"></p><ul id="shop"></ul></section>
 <section id="games"><h3 id="gamesT"></h3><ul id="glist"></ul></section>
 <p class="note">Preços à vista, sem frete; mudam todo dia. Confira na loja o valor, quem vende e o modelo exato antes de pagar. Medidas e consumo são de referência.</p>
-<div class="acts"><button id="q4" aria-pressed="true">Imagem em 4K</button><button id="reset">Meu PC</button></div>
+<div class="acts"><button id="q4" aria-pressed="true" hidden>Imagem em 4K</button><button id="reset">Meu PC</button></div>
 </aside>
-<section id="inicio" aria-label="Comece pelo orçamento" hidden><div id="iniCard"><h1>Monte seu PC</h1><p>Diga quanto quer gastar e para que é. As peças vêm até você.</p><div id="iniForm"></div><div id="iniAlt"><button id="iniCont" class="lk" hidden>Continuar com o PC salvo</button><button id="iniPula" class="lk">Escolher peça por peça</button></div></div></section>
+<section id="inicio" class="cartao" aria-label="Comece pelo orçamento" hidden><div id="iniCard" class="cart"><h1>Monte seu PC</h1><p>Diga quanto quer gastar e para que é. As peças vêm até você.</p><div id="iniForm"></div><div id="iniAlt" class="alt"><button id="iniCont" class="lk" hidden>Continuar com o PC salvo</button><button id="iniPula" class="lk">Escolher peça por peça</button></div></div></section>
+<section id="pguia" class="cartao" aria-label="Guia dos periféricos" hidden><div class="cart"><h1>Monte sua mesa</h1><p>Um orçamento só para os periféricos. Marque o que você precisa.</p>
+<form id="pform"><fieldset><label class="lg" for="p-bud">Quanto você quer gastar?</label><div class="money"><span>R$</span><input id="p-bud" type="number" placeholder="0" inputmode="numeric" min="0" step="1"></div><input id="p-rng" class="rng" type="range" min="300" max="10000" step="50" aria-label="Orçamento dos periféricos"><div class="ends"><span>R$ 300</span><span>R$ 10.000</span></div></fieldset>
+<fieldset class="dir"><legend>O que você precisa? <button type="button" id="pTudo" class="lk">Marcar tudo</button></legend><div class="chips" id="p-itens"></div></fieldset>
+<fieldset><legend>Que cor?</legend><div class="chips" id="p-cor"></div></fieldset>
+<label class="tick"><input type="checkbox" id="p-wl"><span>Prefiro sem fio</span></label>
+<button class="go" type="submit">Montar essa mesa</button><div id="pmsg" aria-live="polite"></div></form>
+<div class="alt"><button id="pPula" class="lk">Escolher item por item</button><button id="pPC" class="lk">Voltar ao PC</button></div></div></section>
 <section id="holo" aria-label="Peça escolhida" hidden>
 <svg id="hl" aria-hidden="true"></svg>
 <div id="hh"><span id="hs"></span><h2 id="hn"></h2><p id="hf" aria-live="polite"></p></div>
@@ -436,7 +445,7 @@ const CAP={'1 SSD de 256 GB (M.2 NVMe)':256,'SSD SATA 240 GB (2,5")':240,'Redrag
 D.storage.forEach(o=>{o.cap=CAP[o.n]||0});
 const fanCount=(fa,c)=>fa.inc?(c.fn||0):(fa.x||0)+1;
 const ID=(k,n)=>sl(n);
-const DEF={v:7,tab:'pc',per:{},bud:1500,g:{bud:4000,use:'gamer',mode:'zero',used:false,res:1,games:['valorant','fortnite','gta5']},plan:null,sel:{case:ID('case','Meu Mid Tower (20 × 50 × 43 cm)'),fans:ID('fans','Kit Rise Mode Energy ARGB (3 fans) + a atual'),mobo:'asus-prime-h610m-e-d4',cpu:'intel-core-i5-13400',cooler:'thermalright-assassin-x-120-r-se',ram:ID('ram','16 GB DDR4 3200 (2×8 GB)'),gpu:ID('gpu','GTX 1660 Super 6 GB (usada)'),storage:ID('storage','1 SSD de 256 GB (M.2 NVMe)'),psu:ID('psu','PCYES Electra 600W (PFC ativo)')},cu:{w:220,h:450,d:420,gpu:330,cool:160,rad:240,mb:['ITX','mATX','ATX'],psu:'ATX'}};
+const DEF={v:7,tab:'pc',per:{},budP:0,gp:{bud:0,itens:[],cor:'',wl:false},bud:1500,g:{bud:4000,use:'gamer',mode:'zero',used:false,res:2.6,games:['valorant','fortnite','gta5']},plan:null,sel:{case:ID('case','Meu Mid Tower (20 × 50 × 43 cm)'),fans:ID('fans','Kit Rise Mode Energy ARGB (3 fans) + a atual'),mobo:'asus-prime-h610m-e-d4',cpu:'intel-core-i5-13400',cooler:'thermalright-assassin-x-120-r-se',ram:ID('ram','16 GB DDR4 3200 (2×8 GB)'),gpu:ID('gpu','GTX 1660 Super 6 GB (usada)'),storage:ID('storage','1 SSD de 256 GB (M.2 NVMe)'),psu:ID('psu','PCYES Electra 600W (PFC ativo)')},cu:{w:220,h:450,d:420,gpu:330,cool:160,rad:240,mb:['ITX','mATX','ATX'],psu:'ATX'}};
 const CUSTOM=ID('case','Meu gabinete (digitar medidas)');
 const clone=o=>JSON.parse(JSON.stringify(o));
 let st=clone(DEF);
@@ -652,7 +661,7 @@ let perG=null,perS={},perTr=[],perKey='';
 function reskin(g,set,trS){g.traverse(o=>{if(!o.isMesh)return;const m=o.material;if(trS.has(m)){skin(m,set.U);return}let n=set.m.get(m);if(!n){n=m.clone();if(PRE.has(m))PRE.set(n,PRE.get(m));if('envMap'in n)n.envMap=null;if(m===MAT.mesh||m===MAT.grid)n.alphaMap=m.alphaMap;skin(n,set.U);set.m.set(m,n)}o.material=n})}
 function buildPer(){
  const key=JSON.stringify(st.per);if(perG&&key===perKey)return;perKey=key;
- if(perG){scene.remove(perG);freeRoot(perG,perTr)}perTr=[];perS={};perG=new THREE.Group();scene.add(perG);
+ suitEnd(true);if(perG){scene.remove(perG);freeRoot(perG,perTr)}perTr=[];perS={};perG=new THREE.Group();scene.add(perG);
  const mon=find('mon',st.per.mon),mh=mon.inch*2.54*(mon.res===3?.394:.49),mw=mon.inch*2.54*(mon.res===3?.919:.872);
  for(const k of PK){const o=find(k,st.per[k]),n0=perTr.length,B=perBag(k,o,perTr,false),g=B.done(),w=new THREE.Group();w.add(g);const P=PLACE[k];w.position.set(P[0],P[1],P[2]);w.rotation.y=P[3];w.scale.setScalar(P[4]);
   if(k==='cam')w.position.set(o.tri?-34:0,o.tri?0:mh+11+1.2-(3.4-(vary(o,3)===2?2.8:1.5)-1),o.tri?-8:-15);
@@ -664,7 +673,7 @@ function buildPer(){
   if(k==='spk'){/* afasta as duas caixas para os lados do monitor */const sx=Math.max(0,mw/2+9-(o.ch==='barra'?0:14));if(o.ch!=='barra'){g.updateMatrixWorld(true);const b=new THREE.Box3().setFromObject(g),half=(b.max.x-b.min.x)/2;w.scale.setScalar(Math.min(1.1,1));w.userData.sx=sx;splitX(g,Math.max(0,mw/2+6.5-half*.62),o.ch==='2.1')}else w.position.set(0,0,-3)}
   perG.add(w);perS[k]=w;w.updateMatrixWorld(true);const b=new THREE.Box3().setFromObject(w);anchors[k]=new V3((b.min.x+b.max.x)/2,b.min.y+(b.max.y-b.min.y)*.62,b.max.z*.6+b.min.z*.4);if(k==='spk')anchors[k].x=b.max.x-5;if(k==='mon')anchors[k].set(mw*.3,11+mh*.3,-13);if(k==='pad'){const big=o.w>60;anchors[k].set(big?w.position.x+o.w/2-5:b.max.x-2,1,b.max.z-3)}if(k==='mic'&&o.arm)anchors[k].set(b.max.x-3,b.max.y*.72,0)}
  perG.position.y=holoG.position.y+.15;for(const k of PK)anchors[k].y+=perG.position.y;
- perG.visible=st.tab==='per';R.shadowMap.needsUpdate=true;bgDirty();
+ perG.visible=st.tab==='per'&&!PI;R.shadowMap.needsUpdate=true;bgDirty();
 }
 /* empurra para os lados o que está longe do centro */
 function splitX(g,d,mid){g.traverse(o=>{if(!o.isMesh)return;const p=o.geometry.attributes.position,a=p.array;for(let i=0;i<a.length;i+=3)if(!mid||Math.abs(a[i])>8.2)a[i]+=Math.sign(a[i])*d;else a[i+2]-=17;p.needsUpdate=true;o.geometry.computeBoundingSphere();o.geometry.computeBoundingBox()})}
@@ -739,7 +748,7 @@ async function liveAll(){
 function liveBtn(k,o){const id=okey(k,o);return canLive&&searchable(k,o)?`<button type="button" class="lv" data-live="${k}" ${busy[id]?'disabled':''}>${busy[id]?'Procurando nas lojas…':'Buscar preço agora'}</button>`:''}
 /* lista de compras da montagem */
 function drawShop(){
- const rows=S.map(([k])=>[k,get(k)]).filter(([k,o])=>searchable(k,o)&&!(o.mine&&!o.c0)).concat(PK.filter(k=>st.per[k]).map(k=>[k,find(k,st.per[k])]));
+ const rows=S.map(([k])=>[k,get(k)]).filter(([k,o])=>searchable(k,o)&&!(o.mine&&!o.c0));{const pr=PK.filter(k=>st.per[k]).map(k=>[k,find(k,st.per[k])]);st.tab==='per'?rows.unshift(...pr):rows.push(...pr)}
  $('shop').innerHTML=rows.map(([k,o])=>{const id=okey(k,o),L=offersOf(k,o),b=trusted(L),c=cheapest(L),u=b&&okUrl(b[2]),rw=!b&&(rawOffers(k,o)[0]||[])[2];
   return `<li><span class="sn">${NAME[k]}<b>${esc(o.n.replace(/ \+ a atual/,''))}</b></span>${b?`<${u?`a href="${esc(u)}" target="_blank" rel="noopener noreferrer"`:'span'} class="buy"><b>${brl(b[1])}</b> ${esc(b[0])} ↗</${u?'a':'span'}>`:rw?`<a href="${esc(okUrl(rw))}" target="_blank" rel="noopener noreferrer" class="buy">Ver preço na KaBuM ↗</a>`:`<span class="nob">${o.cost?brl(o.cost)+' · sem link':'sem oferta ainda'}</span>`}<small>${busy[id]?'<em>Procurando nas lojas…</em>':fail[id]?`<em class="f">${fail[id]}</em>`:b?`${b[7]?'link do comparador':TRUST[b[3]]} · visto em ${esc(b[4])}`:''}${b&&c&&c!==b&&!busy[id]?` · <a href="${esc(okUrl(c[2]))}" target="_blank" rel="noopener noreferrer">${brl(c[1])} na ${esc(c[0])}</a>`:''}</small></li>`}).join('')||'<li><span class="nob">Você já tem todas as peças desta montagem.</span></li>';
  const nb=Object.keys(busy).length;$('liveAll').textContent=nb?'Procurando…':'Buscar todos os preços agora';$('liveTopT').textContent=nb?'Procurando…':'Preços ao vivo';$('liveAll').disabled=$('liveTop').disabled=!!nb||running;
@@ -778,6 +787,8 @@ const RES=[[1,'Full HD'],[1.6,'2K (1440p)'],[2.6,'4K']];
 const USES={office:'Escritório e estudo',gamer:'Gamer',edit:'Edição de vídeo e 3D'};
 const gpuPow=sel=>{const g=getS(sel,'gpu'),p=getS(sel,'cpu');return g.len?g.g:p.ig};
 const gameLv=(pow,gm,mul)=>pow>=gm.rec*mul?2:pow>=gm.min*mul?1:0;
+/* tudo é calculado para 4K; aqui sai a maior imagem em que cada jogo roda bem */
+const melhorTela=(pow,gm)=>{for(const[m,n]of[[2.6,'4K'],[1.6,'2K'],[1,'Full HD']])if(gameLv(pow,gm,m)===2)return[2,'roda bem em '+n];return gameLv(pow,gm,1)?[1,'no básico em Full HD']:[0,'não indicado']};
 const COST=(k,o,mode)=>mode==='up'&&o.mine?0:o.cost;
 const costOf=(sel,mode)=>S.reduce((a,[k])=>a+(COST(k,getS(sel,k),mode)||0),0);
 function planBuild(q){
@@ -1597,7 +1608,7 @@ function buildStage(){
  holoG.traverse(o=>o.raycast=()=>{});for(const m of[ringA,ringB,co])m.userData.c0=m.material.color.clone();halo.traverse(o=>o.raycast=()=>{});
 }
 function setPlace(){
- const pr=st.tab==='per',r=!!st.room&&!pr;if(root)root.visible=!pr&&!INI;if(perG)perG.visible=pr;roomG.visible=r;holoG.visible=!r;scene.background=lin(r?0x07080d:0x04070d);
+ const pr=st.tab==='per',r=!!st.room&&!pr;if(root)root.visible=!pr&&!INI;if(perG)perG.visible=pr&&!PI;roomG.visible=r;holoG.visible=!r;scene.background=lin(r?0x07080d:0x04070d);
  ctl.minAzimuthAngle=r?-.2:-Infinity;ctl.maxAzimuthAngle=r?1.72:Infinity;ctl.autoRotateSpeed=Math.abs(ctl.autoRotateSpeed);
  $('room').hidden=pr;$('room').setAttribute('aria-pressed',r);if(root)sweep();$('holoT').setAttribute('aria-pressed',!!st.holo);bgDirty();wake();
 }
@@ -1654,7 +1665,7 @@ let trail=null;const EXIT={case:[0,1,0],fans:[0,0,1]},exP=window.THREE?new V3():
 const hp=window.THREE?new V3():null,hQ=window.THREE?new THREE.Quaternion():null,qI=window.THREE?new THREE.Quaternion():null,hA=window.THREE?new V3():null;
 function heroTick(dt,now){
  let act=suitTick(dt);
- if(INI&&ok3d){if(!still){ringB.rotation.z+=dt*.16;ringA.rotation.z-=dt*.03;act=true}}
+ if((INI||PI)&&ok3d){if(!still){ringB.rotation.z+=dt*.16;ringA.rotation.z-=dt*.03;act=true}}
  /* o PC se monta ao abrir a página */
  if(HR.pcR<1.3){HR.pcR=still?1.3:Math.min(1.3,HR.pcR+dt/1.1);UP.uR.value=UG.uR.value=HR.pcR;act=true}
  const gt=HR.on?1:0;if(HR.ghost!==gt){const s=dt/(gt?.35:.6);HR.ghost=gt>HR.ghost?Math.min(1,HR.ghost+s):Math.max(0,HR.ghost-s);act=true}
@@ -1708,7 +1719,7 @@ keyT.set(0,-4,0);skyT.set(0,0,0);if(!g)return;
 }
 /* abrir, trocar, escolher e devolver */
 function heroOpen(k){
- if(HR.on&&HR.k===k)return;if(INI)iniOff(true);suitEnd(true);
+ if(HR.on&&HR.k===k)return;if(INI)iniOff(true);if(PI)perIniOff(true);suitEnd(true);
  drawer(null);if(HR.on)heroClose(true);
  HR.on=true;HR.k=popK=k;HR.cand=cur_(k)||D[k][0].id;if(isPer(k)!==(st.tab==='per'))setTab(isPer(k)?'per':'pc',true);HR.yaw=HR.ty=YAW[k];HR.pitch=HR.tp=pit(k);HR.zoom=1;HR.open=false;HR.pose=false;HR.vy=0;HR.spin=!still;$('q').value='';HR.off=false;
  document.body.classList.add('hero');$('holo').hidden=false;listOpen(false);$('offers').hidden=true;heroUI();heroRect();
@@ -1853,7 +1864,7 @@ function init3d(){
  let down=null;const el=R.domElement;heroPointer(el);el.addEventListener('click',()=>{if(SU&&SU.t>.6)suitEnd()});
  el.addEventListener('pointerdown',e=>{down=[e.clientX,e.clientY];wake()});el.addEventListener('wheel',()=>wake(),{passive:true});
  el.addEventListener('pointerup',e=>{
-  if(!down||!root||HR.on||SU||INI){down=null;return}const dx=e.clientX-down[0],dy=e.clientY-down[1];down=null;if(dx*dx+dy*dy>30)return;
+  if(!down||!root||HR.on||SU||INI||PI){down=null;return}const dx=e.clientX-down[0],dy=e.clientY-down[1];down=null;if(dx*dx+dy*dy>30)return;
   const r=el.getBoundingClientRect();applyView();
   ray.setFromCamera(new THREE.Vector2((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1),cam);
   const hit=ray.intersectObjects((st.tab==='per'?perG:root).children,true)[0];if(!hit)return drawer(null);let o=hit.object;while(o&&!o.userData.slot)o=o.parent;if(o)heroOpen(o.userData.slot);
@@ -1902,7 +1913,6 @@ function drawGuide(){
  $('g-use').innerHTML=Object.entries(USES).map(([v,t])=>chip('use','radio',v,t,g.use===v)).join('');
  $('g-mode').innerHTML=chip('mode','radio','zero','Montar do zero',g.mode==='zero')+chip('mode','radio','up','Melhorar o meu PC',g.mode==='up');
  $('g-games').innerHTML=GAMES.map(x=>chip('game','checkbox',x.id,x.n,g.games.includes(x.id))).join('');
- $('g-res').innerHTML=RES.map(r=>chip('res','radio',r[0],r[1],g.res===r[0])).join('');
  $('g-used').checked=g.used;if(document.activeElement!==$('g-bud'))$('g-bud').value=g.bud||'';$('g-rng').value=Math.min(20000,g.bud||1000);
  $('g-gbox').hidden=g.use!=='gamer';$('g-ubox').hidden=g.use==='office';
 }
@@ -1914,14 +1924,14 @@ function drawer(w,g){
  if(ok3d){measure();wake()}
 }
 const guide=on=>drawer(on?'l':null,on);
-$('gbtn').addEventListener('click',()=>drawer(document.body.classList.contains('dl')&&!$('gform').hidden?null:'l',true));
+$('gbtn').addEventListener('click',()=>st.tab==='per'?perIniOn():drawer(document.body.classList.contains('dl')&&!$('gform').hidden?null:'l',true));
 $('lbtn').addEventListener('click',()=>drawer(document.body.classList.contains('dl')&&$('gform').hidden?null:'l',false));
 $('sum').addEventListener('click',()=>drawer(document.body.classList.contains('dr')?null:'r'));
 document.querySelectorAll('.dx').forEach(b=>b.addEventListener('click',()=>drawer(null)));
 $('gform').addEventListener('input',e=>{const t=e.target,g=st.g;
  if(t.id==='g-bud'||t.id==='g-rng'){g.bud=Math.max(0,Number(t.value)||0);if(t.id==='g-rng')$('g-bud').value=g.bud;else $('g-rng').value=g.bud}
  else if(t.name==='use'||t.name==='mode'){g[t.name]=t.value;$('g-gbox').hidden=g.use!=='gamer';$('g-ubox').hidden=g.use==='office'}
- else if(t.name==='res')g.res=Number(t.value);else if(t.name==='game')g.games=t.checked?[...new Set([...g.games,t.value])]:g.games.filter(x=>x!==t.value);else if(t.id==='g-used')g.used=t.checked;
+ else if(t.name==='game')g.games=t.checked?[...new Set([...g.games,t.value])]:g.games.filter(x=>x!==t.value);else if(t.id==='g-used')g.used=t.checked;
  $('gmsg').innerHTML='';save()});
 $('gform').addEventListener('submit',e=>{e.preventDefault();runGuide()});
 $('gmsg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.b){st.g.bud=Number(b.dataset.b)}else if(b.dataset.m)st.g.mode=b.dataset.m;drawGuide();runGuide()});
@@ -1942,9 +1952,9 @@ function drawPlan(){
  $('plan').innerHTML=`<small>Montado pelo guia</small><b>${USES[p.use]} até ${brl(p.bud)}</b><p>${esc(L.join(' '))}</p>`;
 }
 function drawGames(){
- const p=st.plan&&st.plan.sel===JSON.stringify(st.sel)?st.plan:null,mul=p?p.res:1,pow=gpuPow(st.sel),ids=p&&p.use==='gamer'&&p.games.length?p.games:['valorant','fortnite','gta5','fc26','warzone','cyberpunk'];
- $('gamesT').textContent='Jogos em '+RES.find(r=>r[0]===mul)[1];
- $('glist').innerHTML=GAMES.filter(x=>ids.includes(x.id)).map(x=>{const l=gameLv(pow,x,mul);return `<li class="${['no','mid','yes'][l]}"><span>${x.n}</span><b>${pow?['não indicado','no básico','roda bem'][l]:'sem imagem'}</b><small>pede ${l===2||l===1?x.recT:x.minT}</small></li>`}).join('');
+ const p=st.plan&&st.plan.sel===JSON.stringify(st.sel)?st.plan:null,pow=gpuPow(st.sel),ids=p&&p.use==='gamer'&&p.games.length?p.games:['valorant','fortnite','gta5','fc26','warzone','cyberpunk'];
+ $('gamesT').textContent='Como os jogos rodam';
+ $('glist').innerHTML=GAMES.filter(x=>ids.includes(x.id)).map(x=>{const[l,t]=melhorTela(pow,x);return `<li class="${['no','mid','yes'][l]}"><span>${x.n}</span><b>${pow?t:'sem imagem'}</b><small>pede ${l?x.recT:x.minT}</small></li>`}).join('');
 }
 
 /* ---------- resultado ---------- */
@@ -1954,20 +1964,20 @@ $('reset').addEventListener('click',()=>{if(SITE){iniOn();return}const g=st.g;co
 function meters(){
  const pct=Math.round(res.load/res.f.w*100),plv=pct>100?2:pct>80?1:0;
  $('pwv').textContent=`~${res.load} W de ${res.f.w} W`;$('pwb').style.width=Math.min(100,pct)+'%';$('pwb').className=LV[plv];
- const pcC=S.reduce((a,[k])=>a+(get(k).cost||0),0),pk=PK.filter(k=>st.per[k]),peC=pk.reduce((a,k)=>a+(find(k,st.per[k]).cost||0),0),cost=pcC+peC,bud=st.bud||0,no=S.filter(([k])=>price(k,get(k))==='sem preço').length+pk.filter(k=>!find(k,st.per[k]).cost).length;
- $('cov').textContent=cost?brl(cost):'escolha peças com preço';$('cos').textContent=[pk.length?`PC ${brl(pcC)} e periféricos ${brl(peC)}`:'',cost&&bud?(cost>bud?`Passou ${brl(cost-bud)} do orçamento`:`Sobram ${brl(bud-cost)}`):'',no?`${no} ${no>1?'itens':'item'} sem preço lido ainda`:''].filter(Boolean).join(' · ');
- $('cob').style.width=(bud?Math.min(100,cost/bud*100):0)+'%';$('cob').className=bud&&cost>bud?'err':'ok';
+ const pcC=S.reduce((a,[k])=>a+(get(k).cost||0),0),pk=PK.filter(k=>st.per[k]),peC=pk.reduce((a,k)=>a+(find(k,st.per[k]).cost||0),0),cost=pcC+peC,bP=st.budP||0,bud=st.bud||0,no=S.filter(([k])=>price(k,get(k))==='sem preço').length+pk.filter(k=>!find(k,st.per[k]).cost).length;
+ $('cov').textContent=cost?brl(cost):'escolha peças com preço';$('cos').textContent=[pk.length?`PC ${brl(pcC)} e periféricos ${brl(peC)}`:'',pcC&&bud?(pcC>bud?`Passou ${brl(pcC-bud)} do orçamento${pk.length?' do PC':''}`:`Sobram ${brl(bud-pcC)}${pk.length?' no PC':''}`):'',pk.length&&bP?(peC>bP?`Passou ${brl(peC-bP)} do orçamento dos periféricos`:`Sobram ${brl(bP-peC)} nos periféricos`):'',no?`${no} ${no>1?'itens':'item'} sem preço lido ainda`:''].filter(Boolean).join(' · ');
+ $('cob').style.width=(bud?Math.min(100,pcC/bud*100):0)+'%';$('cob').className=bud&&pcC>bud?'err':'ok';
  if(document.activeElement!==$('bud'))$('bud').value=bud||'';$('sumV').textContent=cost?brl(cost):'Sua montagem';
 }
 /* linhas e números dos periféricos */
 function perRows(){for(const k of PK){const id=st.per[k],o=id&&find(k,id),s=o?perFit(k,o):{lv:0,msg:[]},el=rowEl[k];el.className='row '+LV[s.lv]+(hot===k?' hot':'')+(o?'':' vazio');pinEl[k].className='pin '+LV[s.lv]+(hot===k?' hot':'')+(o?'':' vazio');el.querySelector('b').textContent=o?short(o.n):'Escolher';el.querySelector('em').textContent=o?price(k,o):''}}
 /* PC ou mesa com os periféricos */
 function setTab(t,q){
- if(INI)iniOff(true);suitEnd(true);
+ if(INI)iniOff(true);if(PI)perIniOff(true);suitEnd(true);
  if(HR.on&&!q)heroClose(true);st.tab=t;for(const b of document.querySelectorAll('#tabs button'))b.setAttribute('aria-pressed',b.dataset.t===t);
- document.body.classList.toggle('perT',t==='per');if(ok3d){ctl.autoRotate=false;$('spin').setAttribute('aria-pressed','false');buildPer();setPlace();measure();frameView('home');castPC(!HR.list.length);if(!q){HR.pcR=0;R.shadowMap.needsUpdate=true}layout()}save();
+ document.body.classList.toggle('perT',t==='per');if(ok3d){ctl.autoRotate=false;$('spin').setAttribute('aria-pressed','false');buildPer();setPlace();measure();frameView('home');castPC(!HR.list.length);if(!q){HR.pcR=0;R.shadowMap.needsUpdate=true}layout()}if(res)drawShop();save();
 }
-$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b&&b.dataset.t!==st.tab){drawer(null);setTab(b.dataset.t)}});
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b&&b.dataset.t!==st.tab){drawer(null);setTab(b.dataset.t);if(b.dataset.t==='per'&&!Object.keys(st.per).length)perIniOn()}});
 function save(){try{localStorage.setItem(LK,JSON.stringify(st))}catch(e){}}
 function update(){
  res=check();
@@ -1993,9 +2003,62 @@ function iniOn(){
 }
 function iniOff(semVarrer){
  if(!INI)return;INI=false;document.body.classList.remove('ini');$('inicio').hidden=true;$('parts').parentNode.insertBefore($('gform'),$('parts'));$('gform').hidden=true;
- if(ok3d){setPlace();measure();if(!semVarrer)HR.pcR=0;R.shadowMap.needsUpdate=true;wake()}
+ if(ok3d){setPlace();measure();semVarrer?semVarrida():HR.pcR=0;R.shadowMap.needsUpdate=true;wake()}
 }
 let SALVO=false;
+/* ---------- guia de orçamento dos periféricos, separado do PC ---------- */
+let PI=false;const semVarrida=()=>{HR.pcR=UP.uR.value=UG.uR.value=1.3};
+const CORES=[['','Tanto faz'],['p','Preto'],['b','Branco'],['x','Colorido']],PESO={mon:3,chair:1.7,kb:1.25,mouse:1.25,hs:1.25,spk:.8,mic:.8,cam:.75,ctl:.75,pad:.6};
+/* nota de cada modelo pelo que ele oferece */
+function notaPer(k,o,q){
+ let s=.4;
+ if(k==='mon')s=.34*Math.min(o.hz,240)/240+.32*[.05,.5,.85,.88,1][o.res]+.2*Math.min(o.inch,27)/27+({OLED:.2,MiniLED:.12,IPS:.08,VA:.07}[o.pan]||0)-(perFit(k,o).lv?.16:0);
+ else if(k==='kb')s=(o.sw==='memb'?.36:o.sw==='mag'?.78:.64)+(o.wl?.1:0);
+ else if(k==='mouse')s=(o.dpi>=12000?.58:.45)+(o.wl?.18:0)+(o.dock?.05:0);
+ else if(k==='hs')s=.46+(o.wl?.2:0)+(o.drv>=50?.1:0)+(o.rgb?.03:0);
+ else if(k==='pad')s=(o.w>60?.66:o.w>40?.5:.3)+(o.rgb?.14:0);
+ else if(k==='mic')s=(o.tp==='d'?.66:.52)+(o.arm?.16:0)+(o.rgb?.05:0);
+ else if(k==='cam')s={'4K':.78,'2K':.62,'1080p':.5,'720p':.25}[o.res]+(o.fps>=60?.1:0)+(o.af?.1:0);
+ else if(k==='spk')s=(o.ch==='2.1'?.6:.42)+.09*Math.log(o.watts)/Math.LN10+(o.bt?.08:0)+(o.rgb?.05:0);
+ else if(k==='ctl')s=.4+(o.wl?.2:0)+(o.hall?.14:0)+(o.rgb?.04:0);
+ else if(k==='chair')s=.46+(o.rec?.18:0)+(o.pes?.12:0)+(o.kg>=120?.08:0);
+ s+=.16*Math.log(o.cost)/Math.log(5000);const b=trusted(offersOf(k,o));if(b&&b[3]<2)s-=.04;
+ if(!q.cor&&o.cor==='p')s+=.09;if(q.cor){const c=o.cor,ok=q.cor==='x'?!'pbcm'.includes(c)||k==='chair'&&!'pbc'.includes(o.cor2):c===q.cor;s+=ok?.32:k==='cam'||k==='mon'?-.03:-.18}
+ if(q.wl&&'wl'in o)s+=o.wl?.26:-.3;return s;
+}
+/* escolhe um modelo de cada item sem passar do valor */
+function planPer(q){
+ const P=5,B=Math.floor(q.bud/P),L=q.itens.map(k=>({k,op:D[k].filter(o=>o.cost>0&&offersOf(k,o).some(a=>!a[6])).map(o=>({o,c:Math.ceil(o.cost/P),v:PESO[k]*notaPer(k,o,q)}))})).filter(x=>x.op.length);
+ const min=L.reduce((a,x)=>a+Math.min(...x.op.map(y=>y.c))*P,0);if(min>q.bud||!L.length)return{miss:min};
+ let best=new Float64Array(B+1).fill(-1e9);best[0]=0;const esc=[];
+ for(const x of L){const n=new Float64Array(B+1).fill(-1e9),w=new Int16Array(B+1).fill(-1);x.op.forEach((y,i)=>{for(let c=y.c;c<=B;c++){const v=best[c-y.c]+y.v;if(v>n[c]){n[c]=v;w[c]=i}}});best=n;esc.push(w)}
+ let c=0;for(let i=1;i<=B;i++)if(best[i]>best[c]+1e-9||best[c]<-1e8)c=i;if(best[c]<-1e8)return{miss:min};
+ const per={};let cost=0;for(let j=L.length-1;j>=0;j--){const y=L[j].op[esc[j][c]];per[L[j].k]=y.o.id;cost+=y.o.cost;c-=y.c}return{per,cost};
+}
+function drawPG(){const q=st.gp;$('p-bud').value=q.bud||'';$('p-rng').value=Math.min(10000,q.bud||300);$('p-itens').innerHTML=PK.map(k=>chip('pit','checkbox',k,PNAME[k],q.itens.includes(k))).join('');$('p-cor').innerHTML=CORES.map(([v,t])=>chip('pcor','radio',v||'t',t,q.cor===v)).join('');$('p-wl').checked=q.wl}
+function perIniOn(){
+ if(HR.on)heroClose(true);suitEnd(true);drawer(null);PI=true;document.body.classList.add('ini');$('pguia').hidden=false;$('pmsg').innerHTML='';drawPG();$('pPula').textContent=Object.keys(st.per).length?'Voltar para a minha mesa':'Escolher item por item';if(perG)perG.visible=false;if(ok3d)wake();
+}
+function perIniOff(semVarrer){if(!PI)return;PI=false;document.body.classList.remove('ini');$('pguia').hidden=true;if(ok3d){if(perG)perG.visible=st.tab==='per';semVarrer?semVarrida():HR.pcR=0;R.shadowMap.needsUpdate=true;wake()}}
+function runPG(){
+ const q=st.gp,m=t=>{$('pmsg').innerHTML=t};if(!(q.bud>0)){m('<p><b>Diga quanto você quer gastar.</b></p>');$('p-bud').focus();return null}if(!q.itens.length){m('<p><b>Marque pelo menos um item.</b></p>');return null}
+ const r=planPer(q);if(!r.per){const v=Math.ceil(r.miss/10)*10;m(`<p><b>Com ${brl(q.bud)} ainda não dá.</b> Esses itens saem por cerca de ${brl(r.miss)} no mais barato.</p><div class="acts"><button type="button" data-b="${v}">Montar com ${brl(v)}</button></div>`);$('pmsg').scrollIntoView({block:'nearest'});return r}
+ st.per=r.per;st.budP=q.bud;if(st.tab!=='per')setTab('per',true);perIniOff(true);HR.pcR=1.3;update();perSuit(()=>{if(!HR.on&&innerWidth>=900)drawer('r');toast(`Mesa de ${brl(r.cost)} montada`)});return r;
+}
+$('pform').addEventListener('input',e=>{const t=e.target,q=st.gp;if(t.id==='p-bud'||t.id==='p-rng'){q.bud=Math.max(0,Number(t.value)||0);if(t.id==='p-rng')$('p-bud').value=q.bud;else $('p-rng').value=q.bud}else if(t.name==='pit')q.itens=PK.filter(k=>k===t.value?t.checked:q.itens.includes(k));else if(t.name==='pcor')q.cor=t.value==='t'?'':t.value;else if(t.id==='p-wl')q.wl=t.checked;$('pmsg').innerHTML='';save()});
+$('pform').addEventListener('submit',e=>{e.preventDefault();runPG()});
+$('pmsg').addEventListener('click',e=>{const b=e.target.closest('button');if(b){st.gp.bud=Number(b.dataset.b);drawPG();runPG()}});
+$('pTudo').addEventListener('click',()=>{st.gp.itens=st.gp.itens.length===PK.length?[]:PK.slice();drawPG();save()});
+$('pPula').addEventListener('click',()=>{perIniOff();toast('Clique em um número para escolher o item')});
+$('pPC').addEventListener('click',()=>{perIniOff(true);setTab('pc')});
+/* os itens chegam voando até a mesa */
+const PSUIT=[['pad',[0,-26,60],[1.6,0,.4]],['mon',[0,60,-50],[-1.2,1.4,.3]],['kb',[-50,30,70],[1.8,-1,.8]],['mouse',[60,34,70],[1,2.4,1.4]],['hs',[-90,30,20],[.8,-2.6,1]],['spk',[0,70,50],[1.4,0,0]],['mic',[-70,50,-20],[2,1.2,0]],['cam',[20,56,40],[0,3,1]],['ctl',[80,20,50],[1.6,-2,1.2]],['chair',[100,24,-40],[0,3.4,.5]]];
+function perSuit(fim){
+ semVarrida();suitEnd(true);if(!ok3d||!perG){fim&&fim();return}const P=[];
+ for(const[k,o,r]of PSUIT){const g=perS[k];if(!g)continue;g.visible=false;if(st.per[k])P.push({k,g,o:new V3(...o),r,p0:g.position.clone(),q0:g.quaternion.clone(),t0:.2+P.length*.38,d:1.2,ok:false})}
+ const l=P[P.length-1];SU={per:true,t:0,P,glow:0,t1:l?l.t0+l.d+.15:0,d1:1,fim};castPC(false);document.body.classList.add('voo');wake();
+}
+
 $('iniCont').addEventListener('click',()=>{const t=TAB0;iniOff();if(t==='per')setTab('per')});
 $('iniPula').addEventListener('click',()=>{if(SITE||!SALVO){}iniOff();toast('Clique em um número para trocar a peça')});
 let TAB0='pc';
@@ -2012,14 +2075,16 @@ function suitStart(fim){
 function suitTick(dt){
  const s=SU;if(!s)return false;s.t+=dt;s.glow=Math.max(0,s.glow-dt*2.6);
  for(const p of s.P){const u=(s.t-p.t0)/p.d;if(u<0)continue;p.g.visible=true;const w=1-eo(Math.min(1,u)),k=still?.12:1;
+  if(s.per){suQ.setFromEuler(suE.set(p.r[0]*w*k,p.r[1]*w*k,p.r[2]*w*k));p.g.quaternion.copy(suQ).multiply(p.q0);p.g.position.copy(p.p0).addScaledVector(p.o,w*k);if(u>=1&&!p.ok){p.ok=true;s.glow=1}continue}
   suQ.setFromEuler(suE.set(p.r[0]*w*k,p.r[1]*w*k,p.r[2]*w*k));suV.copy(p.c).applyQuaternion(suQ).negate().add(p.c).addScaledVector(p.o,w*k);p.g.position.copy(suV);p.g.quaternion.copy(suQ);
   if(u>=1&&!p.ok){p.ok=true;p.g.position.set(0,0,0);p.g.quaternion.identity();s.glow=1}}
+ if(s.per){if(s.t>=s.t1)suitEnd();return true}
  /* a armadura: as chapas do gabinete chegam abertas e fecham em volta */
  const h=s.h,v=(s.t-s.t1)/s.d1;if(v>=0){h.g.visible=true;const x=1-eio(Math.min(1,v));h.setX(x*(still?.6:3.1));h.g.position.copy(h.cl.cc);h.geo.position.copy(h.cl.cc).negate();h.g.quaternion.identity();h.g.scale.setScalar(1);h.U.uE.value=.3+2.2*Math.max(0,1-Math.abs(v-.9)/.4);h.U.uR.value=Math.min(1.3,v*2.6);h.U.uO.value.copy(h.cl.cc);h.U.uA.value.set(0,1,0);h.U.uS.value=h.cl.ey*1.7}
  if(v>=1.12)suitEnd();return true;
 }
 function suitEnd(mudo){
- const s=SU;if(!s)return;SU=null;for(const p of s.P){p.g.position.set(0,0,0);p.g.quaternion.identity();p.g.visible=true}dropHero(s.h);if(slotG.case)slotG.case.visible=true;document.body.classList.remove('voo');castPC(true);R.shadowMap.needsUpdate=true;wake();if(!mudo&&s.fim)s.fim();
+ const s=SU;if(!s)return;SU=null;if(s.per){for(const p of s.P){p.g.position.copy(p.p0);p.g.quaternion.copy(p.q0)}for(const k of PK)if(perS[k])perS[k].visible=true;if(HR.hide&&perS[HR.hide])perS[HR.hide].visible=false}else{for(const p of s.P){p.g.position.set(0,0,0);p.g.quaternion.identity();p.g.visible=true}dropHero(s.h);if(slotG.case)slotG.case.visible=true}document.body.classList.remove('voo');castPC(true);R.shadowMap.needsUpdate=true;wake();if(!mudo&&s.fim)s.fim();
 }
 
 /* ---------- Sexta-feira: assistente de voz por comandos ---------- */
@@ -2078,33 +2143,38 @@ const jogosEm=t=>JOGO.filter(j=>j[1].test(t)).map(j=>j[0]);
 const depois=(ok,fn,n)=>{let i=0;const h=setInterval(()=>{if(ok()||++i>(n||70)){clearInterval(h);if(ok())fn()}},130)};
 function montarPC(v,t){
  const g=st.g,j=jogosEm(t);g.bud=v;g.mode=!SITE&&/melhor(ar|e|a) (o )?meu|upgrade/.test(t)?'up':'zero';g.use=/escritorio|estud|trabalh|escola|faculdade|planilha/.test(t)?'office':/edicao|editar|edito|render|blender|premiere/.test(t)?'edit':'gamer';
- if(j.length)g.games=j;if(/\b4 ?k\b/.test(t))g.res=2.6;else if(/\b2 ?k\b|1440/.test(t))g.res=1.6;else g.res=1;if(/usad/.test(t))g.used=!/sem usad|nao .*usad/.test(t);
+ if(j.length)g.games=j;g.res=2.6;if(/usad/.test(t))g.used=!/sem usad|nao .*usad/.test(t);
  const r=planBuild(g);if(!r.sel){if(!r.miss)return'Não achei uma montagem com essas escolhas. Tente um valor maior.';VZ.pend={tipo:'montar',v:Math.ceil(r.miss.cost/10)*10,t};return`Com ${falaBRL(v)} ainda não dá. O mais barato sai por ${falaBRL(r.miss.cost)}. Quer que eu monte esse?`}
- if(HR.on)heroClose(true);if(st.tab==='per')setTab('pc');runGuide();const c=costOf(st.sel,g.mode),gp=get('gpu'),fr=j.length?j.map(id=>{const x=GAMES.find(a=>a.id===id),l=gameLv(gpuPow(st.sel),x,g.res);return`${x.n} ${['não vai bem','roda no básico','roda bem'][l]}`}).join(' e '):'';
+ if(HR.on)heroClose(true);if(st.tab==='per')setTab('pc');runGuide();const c=costOf(st.sel,g.mode),gp=get('gpu'),fr=j.length?j.map(id=>{const x=GAMES.find(a=>a.id===id),[l,q]=melhorTela(gpuPow(st.sel),x);return`${x.n} ${l===1?'roda ':l?'':'é '}${q}`}).join(' e '):'';
  return`Pronto! Montei um PC ${g.use==='office'?'para escritório e estudo':g.use==='edit'?'para edição':'gamer'} por ${falaBRL(c)}, com ${gp.len?`a ${falaNome(gp.n)} e `:''}o ${falaNome(get('cpu').n)}.${fr?` ${fr[0].toUpperCase()+fr.slice(1)}.`:''}`;
 }
+const categorias=t=>{let x=' '+t+' ';const L=[];for(const[k,r]of CAT)if(isPer(k)&&r.test(x)){L.push(k);x=x.replace(r,' ')}return L};
+function montarMesa(v,t){const q=st.gp;q.bud=v;let L=/tudo|complet|todos/.test(t)?PK.slice():categorias(t);if(!L.length)L=['mon','kb','mouse','hs'];q.itens=L;q.cor=/branc/.test(t)?'b':/pret/.test(t)?'p':/rosa|colorid|rox|vermelh/.test(t)?'x':'';q.wl=/sem fio/.test(t);const r=runPG();
+ if(r&&!r.per){VZ.pend={tipo:'mesa',v:Math.ceil(r.miss/10)*10,t};if(st.tab!=='per')setTab('per');perIniOn();return`Com ${falaBRL(v)} não dá para tudo isso. O mais barato sai por cerca de ${falaBRL(r.miss)}. Quer que eu monte assim?`}
+ return`Pronto! Montei a sua mesa por ${falaBRL(r.cost)}: ${PK.filter(k=>st.per[k]).map(k=>`${NAME[k].toLowerCase()} ${falaNome(find(k,st.per[k]).n)}`).join(', ')}.`}
 const totalTxt=()=>{if(INI)return'Ainda não montamos nada. Quanto você quer gastar?';const pc=S.reduce((a,[k])=>a+(get(k).cost||0),0),pe=PK.filter(k=>st.per[k]).reduce((a,k)=>a+(find(k,st.per[k]).cost||0),0);return pe?`O total está em ${falaBRL(pc+pe)}: ${falaBRL(pc)} do PC e ${falaBRL(pe)} dos periféricos.`:pc?`O PC está em ${falaBRL(pc)}.`:'Ainda não tem nenhuma peça para comprar na lista.'};
 const precoTxt=(k,o)=>o.mine?'você já tem':o.cost?`custa ${falaBRL(o.cost)}`:'está sem preço confirmado';
 const AJUDA='Você pode dizer: mostra a RTX 4060. Desmonta. Próxima. Encaixa no PC. Monta um PC de 4 mil para jogar Fortnite. Mouse sem fio mais barato. Ou: quanto está dando tudo?';
 /* ---------- entender o pedido: devolve o que ela responde ---------- */
 function entender(bruto){
  let t=limpaFala(bruto),m;const H=HR.on,ho=H?find(HR.k,HR.cand):null,is=r=>r.test(t);if(!t)return'Oi! Pode falar. Se quiser ideias, diga: ajuda.';
- if(VZ.pend){const p=VZ.pend;VZ.pend=null;if(p.tipo==='montar'&&/^(sim|quero|pode|isso|claro|bora|manda|monta|ok|beleza)/.test(t))return montarPC(p.v,p.t);if(p.tipo==='valor'&&(m=t.match(/\d{3,6}/)))return montarPC(+m[0],p.t+' '+t);if(/^(nao|deixa|cancela)/.test(t))return'Tudo bem.'}
+ if(VZ.pend){const p=VZ.pend;VZ.pend=null;if(p.tipo==='montar'&&/^(sim|quero|pode|isso|claro|bora|manda|monta|ok|beleza)/.test(t))return montarPC(p.v,p.t);if(p.tipo==='mesa'&&/^(sim|quero|pode|isso|claro|bora|manda|monta|ok|beleza)/.test(t))return montarMesa(p.v,p.t);if(p.tipo==='mesaV'&&(m=t.match(/\d{3,6}/)))return montarMesa(+m[0],p.t+' '+t);if(p.tipo==='valor'&&(m=t.match(/\d{3,6}/)))return montarPC(+m[0],p.t+' '+t);if(/^(nao|deixa|cancela)/.test(t))return'Tudo bem.'}
  if(is(/^(obrigad|valeu|tchau|ate mais|pode parar de ouvir|para de ouvir|desliga|e so isso)/)){VZ.fim=true;return'Por nada! Quando quiser, é só chamar.'}
  if(is(/\bajuda\b|o que voce (faz|sabe|consegue)|como (te|voce) (uso|funciona)|quais comandos/))return AJUDA;
  if(is(/quem e voce|seu nome|como voce se chama/))return'Eu sou a Sexta-feira, a assistente do Monte seu PC. Eu mostro, comparo e encaixo as peças para você.';
  if(is(/^(oi|ola|opa|e ai|bom dia|boa tarde|boa noite)( tudo bem)?$/))return'Oi! O que você quer montar hoje?';
  /* montar um PC por valor */
  const val=(t.replace(/\b(rtx|gtx|rx|ryzen|i\d|core)\s*\d*\s*\d{3,5}\b/g,' ').match(/\b(\d{3,6})\b/)||[])[1],quer=is(/\b(monta|monte|montar|montagem|faz|faca|cria|orcamento)\b/)&&is(/\bpc\b|computador|maquina|orcamento|setup/)||is(/\b(tenho|gastar|gasto)\b/)&&val||is(/\b(pc|computador)\b.*\b(de|ate|por|com) \d{3,6}/);
+ const mesa=is(/periferic|\bmesa\b/)||is(/\bsetup\b/)&&!is(/\bpc\b|computador/);if((mesa||PI)&&val&&+val>=50)return montarMesa(+val,t);if(mesa&&is(/monta|orcamento|guia/)){VZ.pend={tipo:'mesaV',t};if(H)heroClose(true);if(st.tab!=='per')setTab('per');perIniOn();return'Quanto você quer gastar nos periféricos, e o que precisa?'}
  if(INI&&val&&+val>=300&&!categoria(t))return montarPC(+val,t);if(quer){if(val&&+val>=300)return montarPC(+val,t);VZ.pend={tipo:'valor',t};return'Bora! Com quanto você quer montar?'}
  /* roda tal jogo? */
- const js=jogosEm(t);if(js.length&&is(/roda|rodar|jogar|aguenta|pega|da pra|consigo/)){const p=gpuPow(st.sel),mul=/\b4 ?k\b/.test(t)?2.6:/\b2 ?k\b/.test(t)?1.6:1;return js.map(id=>{const x=GAMES.find(a=>a.id===id),l=gameLv(p,x,mul);return`${x.n} ${[`não é indicado nesse PC. O mínimo é ${x.minT}`,'roda no básico nesse PC','roda bem nesse PC'][l]}.`}).join(' ')}
+ const js=jogosEm(t);if(js.length&&is(/roda|rodar|jogar|aguenta|pega|da pra|consigo/)){const p=gpuPow(st.sel),mul=/\b4 ?k\b/.test(t)?2.6:/\b2 ?k\b/.test(t)?1.6:/full/.test(t)?1:0;return js.map(id=>{const x=GAMES.find(a=>a.id===id);if(!mul){const[l,q]=melhorTela(p,x);return l?`${x.n} ${l===1?'roda ':''}${q} nesse PC.`:`${x.n} não é indicado nesse PC. O mínimo é ${x.minT}.`}const l=gameLv(p,x,mul);const em=mul===2.6?' em 4K':mul===1.6?' em 2K':' em Full HD';return`${x.n}${em} ${['não é indicado nesse PC','roda no básico nesse PC','roda bem nesse PC'][l]}.${l<2&&mul>1?` ${x.n} ${(q=>q[0]===1?'roda '+q[1]:q[0]?q[1]:'é '+q[1])(melhorTela(p,x))}.`:''}`}).join(' ')}
  let k=categoria(t);const ex=k?acharExtremo(t,k):H&&is(/barat|car[ao]\b|melhor/)?acharExtremo(t,HR.k):null;
  if(k&&is(/o que e|pra que serve|para que serve|que faz|me explica|explica/))return EXPL[k];
  if(is(/total|quanto (esta|ta|deu|da|ficou|vai dar)|tudo (custa|sai)|soma/)&&!ex){if(H)heroClose();return totalTxt()}
  if(is(/tudo encaixa|encaixa tudo|problema|compativ|esta certo|ta certo|combina/)&&!k){if(H){const s=fitOf(HR.k,ho);return s.lv===0?'Essa encaixa no seu PC.':s.msg[0]}const e=res.all.filter(a=>a.lv===2),w=res.all.length-e.length;if(!e.length)return w?`Tudo encaixa, com ${w===1?'um aviso':w+' avisos'}. ${res.all[0].t}`:'Tudo encaixa. Pode montar tranquilo.';return e[0].t}
  if(is(/configurac|especifica|detalhe|ficha|fala (mais )?(dela|dele|sobre)/)&&H&&!k)return facts(HR.k,ho).map(a=>a.join(': ')).join('. ')+'.';
- if(INI)iniOff();
+ if(INI)iniOff();if(PI)perIniOff();
  /* a peça que está na frente */
  const fala2=x=>`${falaNome(x.n)}: ${precoTxt(HR.k,x)}.${(s=>s.lv===2?' Mas atenção: '+s.msg[0]:'')(fitOf(HR.k,x))}`;
  if(H&&!k&&!ex){
@@ -2125,7 +2195,7 @@ function entender(bruto){
  if(is(/guia de orcamento/)){if(H)heroClose(true);drawer('l',true);return'Abri o guia. Você também pode me falar o valor.'}
  if(is(/onde compr|\blojas?\b|\blinks?\b/)&&!k){if(H)heroClose(true);drawer('r');return'Os links das lojas estão na tela.'}
  if(is(/fecha|^sai/)&&!k){drawer(null);return'Fechei.'}
- if(is(/periferic|\bmesa\b|\bsetup\b/)&&!k){if(H)heroClose(true);drawer(null);setTab('per');return'Essa é a sua mesa. O que está em azul você ainda não escolheu.'}
+ if(is(/periferic|\bmesa\b|\bsetup\b/)&&!k){if(H)heroClose(true);drawer(null);setTab('per');if(!Object.keys(st.per).length){perIniOn();VZ.pend={tipo:'mesaV',t:''};return'Sua mesa está vazia. Quanto você quer gastar, e o que precisa?'}return'Essa é a sua mesa. O que está em azul você ainda não escolheu.'}
  if(is(/^(mostra|volta|abre|ver|vai)?.*\b(pc|computador|gabinete todo)\b/)&&!k&&!js.length&&!acharModelo(t)){if(H)heroClose(true);drawer(null);setTab('pc');return'Aqui está o seu PC.'}
  if(is(/holograma/)){$('holoT').click();return st.holo?'Modo holograma ligado.':'Modo holograma desligado.'}
  if(is(/\bquarto\b/)){if(st.tab==='per')setTab('pc');$('room').click();return st.room?'Coloquei o PC no quarto.':'Tirei o quarto.'}
@@ -2133,7 +2203,7 @@ function entender(bruto){
  if(is(/por tras|de tras|atras|traseira/)&&!k){if(H)heroClose(true);if(ok3d){const d=cam.position.distanceTo(ctl.target);if(st.room&&st.tab!=='per')$('room').click();cam.position.set(.35,.14,-1).normalize().multiplyScalar(d).add(ctl.target);ctl.update();wake()}return'Essa é a parte de trás.'}
  if(is(/de frente|pela frente|^frente/)&&!k)return vista('front','De frente.');if(is(/de lado|lateral/)&&!k)return vista('side','De lado.');if(is(/de cima|por cima/)&&!k)return vista('top','De cima.');if(is(/normal|centraliza/)&&!k)return vista('home','Voltei para a vista normal.');
  if(!H&&is(/^(gira|girar|roda)\b/)&&!k){if(!ctl.autoRotate)$('spin').click();return'Girando.'}if(!H&&is(/^(para|parar)\b/)&&!k){if(ctl.autoRotate)$('spin').click();return'Parei.'}
- if(is(/recomeca|comeca de novo|do zero/)){if(H)heroClose(true);iniOn();return'Vamos do começo. Quanto você quer gastar?'}
+ if(is(/recomeca|comeca de novo|do zero/)){if(H)heroClose(true);if(st.tab==='per')setTab('pc');iniOn();return'Vamos do começo. Quanto você quer gastar?'}
  /* tirar um periférico */
  if(k&&is(/^(tira|remove|tirar)/)){if(isPer(k)&&st.per[k]){const n=Object.assign({},st.per);delete n[k];st.per=n;if(H)heroClose(true);update();return`Tirei ${ART(k)} ${NAME[k].toLowerCase()} da mesa.`}return isPer(k)?'Isso não está na mesa.':'Essa peça o PC precisa. Eu posso trocar por outra.'}
  /* peça ou modelo */
@@ -2194,7 +2264,7 @@ if(SITE){$('liveTop').hidden=$('liveAll').hidden=$('g-modebox').hidden=true;$('r
 function start(d){
  let saved=d&&d.sel&&d.v===7?d:null;
  if(!saved){try{const x=JSON.parse(localStorage.getItem(LK));if(x&&x.sel&&x.v===7)saved=x}catch(e){}}
- SALVO=!!saved;if(saved){TAB0=saved.tab||'pc';st.sel=Object.assign({},DEF.sel,saved.sel);st.cu=Object.assign({},DEF.cu,saved.cu||{});st.g=Object.assign({},DEF.g,saved.g||{});st.plan=saved.plan||null;if(typeof saved.bud==='number')st.bud=saved.bud;st.per={};for(const k of PK)if(saved.per&&D[k].some(o=>o.id===saved.per[k]))st.per[k]=saved.per[k];st.room=!!saved.room;st.holo=!!saved.holo}
+ SALVO=!!saved;if(saved){TAB0=saved.tab||'pc';st.sel=Object.assign({},DEF.sel,saved.sel);st.cu=Object.assign({},DEF.cu,saved.cu||{});st.g=Object.assign({},DEF.g,saved.g||{});st.plan=saved.plan||null;st.g.res=2.6;if(typeof saved.bud==='number')st.bud=saved.bud;st.per={};for(const k of PK)if(saved.per&&D[k].some(o=>o.id===saved.per[k]))st.per[k]=saved.per[k];st.budP=saved.budP||0;st.gp=Object.assign({},DEF.gp,saved.gp||{});st.gp.itens=(st.gp.itens||[]).filter(isPer);st.room=!!saved.room;st.holo=!!saved.holo}
  S.forEach(([k])=>{if(!D[k].some(o=>o.id===st.sel[k]))st.sel[k]=DEF.sel[k]});
  drawGuide();initLive();
  try{init3d()}catch(e){console.error(e);$('loading').innerHTML='<span>Este aparelho não conseguiu abrir o 3D.<br>As peças, o guia e os avisos continuam funcionando.</span>';$('pins').hidden=true}
