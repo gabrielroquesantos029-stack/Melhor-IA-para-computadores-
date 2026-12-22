@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T03:27:09.684Z",
+ "atualizado": "2026-12-22T10:09:54.100Z",
  "ofertas": {
   "case": {
    "SQUAD QG200 (mATX, sem ventoinhas)": [
@@ -248,7 +248,7 @@
      1,
      "22/12/2026",
      "vendido por ALLIGATOR SHOP COMERCIO",
-     0,
+     3,
      0
     ]
    ],
@@ -393,7 +393,7 @@
      "https://www.kabum.com.br/produto/129653/placa-mae-asus-prime-a520m-e-amd-am4-matx-ddr4-preto-90mb1510-c1bay0",
      2,
      "22/12/2026",
-     "mesmo; R$ 417,99 com cupom PRESENTE",
+     "mesmo; R$ 417,99",
      0,
      0
     ]
@@ -775,7 +775,7 @@
      "https://www.kabum.com.br/produto/520366/processador-amd-ryzen-5-8500g-3-5-ghz-5-0ghz-max-turbo-cache-22mb-6-nucleos-12-threads-am5-com-video-integrado-100-100000931box",
      2,
      "22/12/2026",
-     "com cupom AMDNATALINO",
+     "",
      0,
      0
     ]
@@ -1895,7 +1895,7 @@
      "https://www.kabum.com.br/produto/996572/placa-de-video-husky-alpha-rtx-3060-nvidia-12gb-gddr6-192-bit-dual-fan-hdmi-3x-displayport-hvg023060",
      2,
      "22/12/2026",
-     "Husky Alpha.; com cupom ZAFADINHO10 sai 2.339,99",
+     "Husky Alpha",
      0,
      0
     ],
@@ -1905,7 +1905,7 @@
      "https://www.kabum.com.br/produto/384627/placa-de-video-rtx-3060-ventus-2x-msi-nvidia-geforce-12gb-gddr6-dlss-ray-tracing-rtx-3060-ventus-2x-12g-oc",
      2,
      "22/12/2026",
-     "MSI Ventus 2X OC.; com cupom ZAFADINHO10 sai 2.879,99",
+     "MSI Ventus 2X OC",
      0,
      0
     ],
@@ -1950,7 +1950,7 @@
      2,
      "22/12/2026",
      "ASUS Dual White OC",
-     0,
+     3,
      0
     ],
     [
@@ -2035,7 +2035,7 @@
      "https://www.kabum.com.br/produto/1078393/placa-de-video-palit-rtx5070-infinity-3-oc-12gb-gddr7-ne75070s19k9-gb2050s",
      2,
      "22/12/2026",
-     "Palit Infinity 3 OC.; com cupom ZAFADINHO10 sai 6.209,99",
+     "Palit Infinity 3 OC",
      0,
      0
     ],
@@ -2045,7 +2045,7 @@
      "https://www.kabum.com.br/produto/706476/placa-de-video-asus-prime-rtx-5070-o12g-nvidia-geforce-12gb-gddr7-blackwell-e-dlss4-ray-tracing-edicao-oc-90yv0m10-m0na00",
      2,
      "22/12/2026",
-     "ASUS Prime OC.; com cupom ZAFADINHO10 sai 6.299,99",
+     "ASUS Prime OC",
      0,
      0
     ],
@@ -2055,7 +2055,7 @@
      "https://www.kabum.com.br/produto/1078273/placa-de-video-nvidia-zotac-rtx-5070-12gb-gaming-solid-oc-gddr7-192bits-zotac-zt-b50700j-10p",
      2,
      "22/12/2026",
-     "Zotac Gaming Solid OC.",
+     "Zotac Gaming Solid OC",
      0,
      0
     ]
@@ -2067,7 +2067,7 @@
      "https://www.kabum.com.br/produto/755114/placa-de-video-gigabyte-rtx-5070-ti-eagle-ice-sff-16gb-gddr7-256-bits-gv-n507teagleoc-ice-16gd",
      1,
      "22/12/2026",
-     "Gigabyte Eagle OC Ice SFF.",
+     "Gigabyte Eagle OC Ice SFF",
      0,
      0
     ],
@@ -2087,7 +2087,7 @@
      "https://www.kabum.com.br/produto/988703/placa-de-video-palit-geforce-rtx-5070-ti-16gb-gamingpro-s-gddr7-256bits-ne7507t019t2-gb2031u",
      2,
      "22/12/2026",
-     "Palit GamingPro-S.; com cupom ZAFADINHO10 sai 9.899,99",
+     "Palit GamingPro-S",
      0,
      0
     ]
@@ -2099,13 +2099,13 @@
      "https://www.kabum.com.br/produto/1078394/placa-de-video-palit-rtx5080-infinity-3-16gb-gddr7-ne75080019t2-gb2035s",
      2,
      "22/12/2026",
-     "Palit Infinity 3.",
+     "Palit Infinity 3",
      0,
      0
     ],
     [
      "Kabum",
-     13449,
+     12104.1,
      "https://www.kabum.com.br/produto/776956/placa-de-video-rtx-5080-shadow-3x-oc-16g-msi-nvidia-geforce-16gb-gddr7-256bits-dlss-ray-tracing-912-v531-031",
      1,
      "22/12/2026",
@@ -2119,7 +2119,7 @@
      "https://www.kabum.com.br/produto/1078255/placa-de-video-nvidia-gainward-rtx-5080-16gb-python-iii-gddr7-256bits-gainward-ne75080019t2-gb2035t",
      2,
      "22/12/2026",
-     "Gainward Python III.; com cupom ZAFADINHO10 sai 12.599,99",
+     "Gainward Python III",
      0,
      0
     ]
@@ -2259,7 +2259,7 @@
      "https://www.kabum.com.br/produto/690385/placa-de-video-asus-prime-rx-9070-xt-o16g-amd-radeon-16gb-gddr6-axial-tech-opengl-4-6-90yv0l71-m0na00",
      2,
      "22/12/2026",
-     "ASUS Prime OC.; com cupom ZAFADINHO10 sai 7.289,99",
+     "ASUS Prime OC",
      0,
      0
     ],
@@ -2287,7 +2287,7 @@
     ],
     [
      "Kabum",
-     1724.01,
+     1621.43,
      "https://www.kabum.com.br/produto/1022083/placa-de-video-afox-geforce-gtx-1650-dual-fan-4gb-gddr6-128-bits-af1650-4096d6h7-v2",
      1,
      "22/12/2026",
@@ -2765,8 +2765,8 @@
      "https://www.kabum.com.br/produto/1021927/ssd-kingston-nv3-500gb-m-2-2280-nvme-gen4-rapido-e-compacto-para-upgrade-de-pc-ou-notebook-snv3s-500g",
      1,
      "22/12/2026",
-     "Kingston NV3 500 GB, PCIe 4.0; vendedor não informado na listagem",
-     3,
+     "vendido por Wolf System Informatica",
+     0,
      0
     ]
    ],
@@ -2787,8 +2787,8 @@
      "https://www.kabum.com.br/produto/1021923/kingston-nv3-2tb-m-2-2280-nvme-ssd-pcie-4-0-gen-4x4-ate-6000-mb-s-snv3s-2000g",
      1,
      "22/12/2026",
-     "vendedor não informado na listagem",
-     3,
+     "vendido por Wolf System Informatica",
+     0,
      0
     ]
    ],
@@ -3005,7 +3005,7 @@
      "https://www.kabum.com.br/produto/603223/fonte-husky-sledger-650w-80-plus-bronze-cybenetics-bronze-pfc-ativo-bivolt-hfn650pt",
      2,
      "22/12/2026",
-     "R$ 241,79 com cupom ACHADINHO",
+     "R$ 241,79",
      0,
      0
     ],
