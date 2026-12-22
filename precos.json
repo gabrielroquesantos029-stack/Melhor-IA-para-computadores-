@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-22T10:09:54.100Z",
+ "atualizado": "2026-12-22T22:24:48.001Z",
  "ofertas": {
   "case": {
    "SQUAD QG200 (mATX, sem ventoinhas)": [
     [
      "Kabum",
-     124.99,
+     129.99,
      "https://www.kabum.com.br/produto/1056523/gabinete-gamer-squad-qg200-mini-tower-micro-atx-e-mini-itx-frontal-e-lateral-em-vidro-usb-30-sem-fans-sgn200",
      2,
      "22/12/2026",
@@ -151,7 +151,7 @@
     ],
     [
      "Kabum",
-     1189.99,
+     1274.99,
      "https://www.kabum.com.br/produto/1065345/gabinete-gamer-montech-king-95-pro-argb-mid-tower-vidro-temperado-atx-white-sem-fonte-com-6-fans",
      2,
      "22/12/2026",
@@ -473,11 +473,11 @@
     ],
     [
      "Kabum",
-     2489.99,
+     2726.99,
      "https://www.kabum.com.br/produto/523518/processador-amd-ryzen-5-5600gt-4-6ghz-cache-19mb-am4-6-nucleos-12-threads-placa-de-video-com-cooler-100-100001488",
      1,
      "22/12/2026",
-     "vendido por Oficina dos Bits",
+     "vendido por J&J",
      0,
      0
     ]
@@ -495,7 +495,7 @@
     ],
     [
      "Kabum",
-     949.99,
+     944.99,
      "https://www.kabum.com.br/produto/339271/processador-intel-core-i3-12100-30ghz-cache-12mb-8-threads-lga-1700-bx8071512100",
      2,
      "22/12/2026",
@@ -987,11 +987,11 @@
    "Intel Core i5-10400F": [
     [
      "Kabum",
-     899.9,
+     1305.95,
      "https://www.kabum.com.br/produto/162097/processador-intel-core-i5-10400f-2-9ghz-4-3ghz-turbo-hexa-core-cache-12mb-lga-1200-bx8070110400f",
      1,
      "22/12/2026",
-     "vendido por Rei Batuta Info",
+     "vendido por REDE MATRIX",
      0,
      0
     ]
@@ -1058,7 +1058,7 @@
      1,
      "22/12/2026",
      "vendido por MG INFORMATICA",
-     0,
+     3,
      0
     ]
    ],
@@ -1077,7 +1077,7 @@
    "AMD Ryzen 9 7900X": [
     [
      "Kabum",
-     2829.99,
+     2819.99,
      "https://www.kabum.com.br/produto/390993/processador-amd-ryzen-9-7900x-4-70ghz-turbo-5-60ghz-cache-76mb-am5-radeon-graphics-com-vi-deo-100-100000589wof",
      2,
      "22/12/2026",
@@ -1099,7 +1099,7 @@
    "AMD Ryzen 9 7950X": [
     [
      "Kabum",
-     3744.56,
+     3684.17,
      "https://www.kabum.com.br/produto/390981/processador-amd-ryzen-radeon-9-7950x-2200mhz-cache-80mb-1hexa-core-am5-video-integrado-100-100000514wof",
      1,
      "22/12/2026",
@@ -1490,7 +1490,7 @@
      1,
      "22/12/2026",
      "2 unidades de R$ 866,80",
-     0,
+     3,
      0,
      2
     ],
@@ -1529,7 +1529,7 @@
     ],
     [
      "Kabum",
-     2499.99,
+     2399.99,
      "https://www.kabum.com.br/produto/349654/memoria-kingston-fury-beast-16gb-5600mhz-ddr5-cl40-preto-kf556c40bb-16",
      1,
      "22/12/2026",
@@ -1573,7 +1573,7 @@
    "8 GB DDR4 3200 Kingston Fury Beast (1×8)": [
     [
      "Kabum",
-     574.19,
+     544.49,
      "https://www.kabum.com.br/produto/313833/memoria-kingston-fury-beast-8gb-3200mhz-ddr4-cl16-preto-kf432c16bb-8",
      1,
      "22/12/2026",
@@ -1607,7 +1607,7 @@
    "16 GB DDR5 5600 Kingston Fury Beast (1×16)": [
     [
      "Kabum",
-     2499.99,
+     2399.99,
      "https://www.kabum.com.br/produto/349654/memoria-kingston-fury-beast-16gb-5600mhz-ddr5-cl40-preto-kf556c40bb-16",
      1,
      "22/12/2026",
@@ -1673,7 +1673,7 @@
    "32 GB DDR5 6000 XPG Lancer RGB (2×16)": [
     [
      "Kabum",
-     5899.99,
+     5879.99,
      "https://www.kabum.com.br/produto/526516/memoria-ram-xpg-lancer-rgb-32gb-2x16gb-6000mhz-ddr5-cl30-preto-ax5u6000c3016g-dclarbk",
      2,
      "22/12/2026",
@@ -1783,7 +1783,7 @@
     ],
     [
      "Kabum",
-     1754.09,
+     1773.81,
      "https://www.kabum.com.br/produto/1003353/placa-de-video-pcyes-gpu-nvidia-geforce-gtx-1660-super-6gb-gddr6-192-bit-dual-fan-full-size-pa1660s6gr6df",
      1,
      "22/12/2026",
@@ -1810,7 +1810,7 @@
      1,
      "22/12/2026",
      "vendido por Kometa",
-     0,
+     3,
      0
     ],
     [
@@ -1879,11 +1879,11 @@
     ],
     [
      "Kabum",
-     3026.69,
+     2599,
      "https://www.kabum.com.br/produto/739164/placa-de-video-pcyes-rtx-3050-projeto-edge-8gb-gddr6-128-bits-pvrtx30508wtpe",
      1,
      "22/12/2026",
-     "vendido por DIGITUSUL",
+     "vendido por 59.467.313 JOAO VITTOR PRADO ABREU",
      0,
      0
     ]
@@ -1896,7 +1896,7 @@
      2,
      "22/12/2026",
      "Husky Alpha",
-     0,
+     3,
      0
     ],
     [
@@ -1923,7 +1923,7 @@
    "RTX 4060 8 GB": [
     [
      "Kabum",
-     3443.49,
+     3540.49,
      "https://www.kabum.com.br/produto/1097436/placa-de-video-pcyes-nvidia-geforce-rtx-4060-gddr6-8gb-128-bit-dual-fan-preta-ray-tracing",
      1,
      "22/12/2026",
@@ -2031,7 +2031,7 @@
    "RTX 5070 12 GB": [
     [
      "Kabum",
-     7199.99,
+     6999.99,
      "https://www.kabum.com.br/produto/1078393/placa-de-video-palit-rtx5070-infinity-3-oc-12gb-gddr7-ne75070s19k9-gb2050s",
      2,
      "22/12/2026",
@@ -2191,11 +2191,11 @@
    "RX 9050 8 GB": [
     [
      "Kabum",
-     2716.05,
+     2849.31,
      "https://www.kabum.com.br/produto/1069585/placa-de-video-gigabyte-amd-radeon-rx-9050-gaming-oc-8gb-gddr6-fsr-ray-tracing-gv-r9050gaming-oc-8gd",
      1,
      "22/12/2026",
-     "vendido por LOGIN INFORMATICA",
+     "vendido por Infotech Campinas",
      0,
      0
     ],
@@ -2287,7 +2287,7 @@
     ],
     [
      "Kabum",
-     1621.43,
+     1724.01,
      "https://www.kabum.com.br/produto/1022083/placa-de-video-afox-geforce-gtx-1650-dual-fan-4gb-gddr6-128-bits-af1650-4096d6h7-v2",
      1,
      "22/12/2026",
@@ -2707,7 +2707,7 @@
     ],
     [
      "Kabum",
-     289.99,
+     299,
      "https://www.kabum.com.br/produto/202655/ssd-adata-su650-240gb-leitura-520-mb-s-gravacao-450mb-s-asu650ss-240gt-r",
      2,
      "22/12/2026",
@@ -2788,7 +2788,7 @@
      1,
      "22/12/2026",
      "vendido por Wolf System Informatica",
-     0,
+     3,
      0
     ]
    ],
@@ -2876,7 +2876,7 @@
      1,
      "22/12/2026",
      "vendido por TH INFORMATICA",
-     0,
+     3,
      0
     ]
    ]
@@ -3251,11 +3251,11 @@
    "AOC Agon G50 24\" 144 Hz": [
     [
      "KaBuM",
-     729.0,
+     729,
      "https://www.kabum.com.br/produto/957888/monitor-gamer-aoc-agon-g50-24-144hz-0-5ms-ips-full-hd-hdr10-g-sync-24g50f",
      1,
-     "21/12/2026",
-     "",
+     "22/12/2026",
+     "vendido por Magalu",
      0,
      0
     ]
@@ -3263,10 +3263,10 @@
    "Superframe Precision 23,8\" 180 Hz": [
     [
      "KaBuM",
-     559.99,
+     604.99,
      "https://www.kabum.com.br/produto/1061763/monitor-gamer-superframe-precision-23-8-pol-flat-full-hd-ips-1ms-180hz-99-srgb-freesync-g-sync-hdmi-dp-sf-mn-pre24fsifd1b",
-     1,
-     "21/12/2026",
+     2,
+     "22/12/2026",
      "",
      0,
      0
@@ -3275,10 +3275,10 @@
    "Superframe Vision 23,8\" 240 Hz": [
     [
      "KaBuM",
-     674.99,
+     694.99,
      "https://www.kabum.com.br/produto/1059606/monitor-gamer-superframe-vision-23-8-pol-full-hd-fast-ips-240hz-hdr-freesync-g-sync-hdmi-dp-sfvsfb-24240-full-hd-pro",
-     1,
-     "21/12/2026",
+     2,
+     "22/12/2026",
      "",
      0,
      0
@@ -3289,8 +3289,8 @@
      "KaBuM",
      349.99,
      "https://www.kabum.com.br/produto/1059820/monitor-gamer-ninja-tenseigan-21-5-pol-full-hd-1ms-120hz-98-srgb-vga-hdmi-gn-mn-tsg21fsvfc1b",
-     1,
-     "21/12/2026",
+     2,
+     "22/12/2026",
      "",
      0,
      0
@@ -3299,11 +3299,11 @@
    "Samsung Essential S3 24\" 120 Hz": [
     [
      "KaBuM",
-     619.99,
+     594.9,
      "https://www.kabum.com.br/produto/883651/monitor-gamer-samsung-24-fhd-120-hz-hdmi-dp-s3-preto",
      1,
-     "21/12/2026",
-     "",
+     "22/12/2026",
+     "vendido por GIGANTEC",
      0,
      0
     ]
@@ -3311,11 +3311,11 @@
    "LG 24MS500 24\" 100 Hz": [
     [
      "KaBuM",
-     660.97,
+     739.99,
      "https://www.kabum.com.br/produto/644868/monitor-gamer-lg-24-full-hd-100hz-ips-5ms-hdmi-ajuste-de-inclinacao-preto-24ms500-b",
      1,
-     "21/12/2026",
-     "",
+     "22/12/2026",
+     "vendido por NegociuN",
      0,
      0
     ]
@@ -3323,11 +3323,11 @@
    "LG UltraGear 27G411B 27\" 144 Hz": [
     [
      "KaBuM",
-     719.1,
+     669.76,
      "https://www.kabum.com.br/produto/1077449/monitor-gamer-lg-ultragear-27g411b-144hz-nativo-fhd-compativel-com-nvidia",
      1,
-     "21/12/2026",
-     "",
+     "22/12/2026",
+     "vendido por Magalu",
      0,
      0
     ]
@@ -3338,8 +3338,8 @@
      719.1,
      "https://www.kabum.com.br/produto/1076115/monitor-gamer-lg-25-fhd-ultragear-200hz-1ms-25g523b-b",
      1,
-     "21/12/2026",
-     "",
+     "22/12/2026",
+     "vendido por Magalu",
      0,
      0
     ]
@@ -3347,11 +3347,11 @@
    "AOC Agon G50 27\" 144 Hz": [
     [
      "KaBuM",
-     759.0,
+     869,
      "https://www.kabum.com.br/produto/957889/monitor-gamer-aoc-agon-g50-27-full-hd-ips-144hz-0-5ms-g-sync-hdmi-displayport-27g50f-57",
      1,
-     "21/12/2026",
-     "",
+     "22/12/2026",
+     "vendido por Magalu",
      0,
      0
     ]
@@ -3359,11 +3359,11 @@
    "HQ 27\" curvo 200 Hz branco": [
     [
      "KaBuM",
-     864.99,
+     1174,
      "https://www.kabum.com.br/produto/1063595/monitor-gamer-hq-27-branco-curvo-1ms-200hz-amd-freesync-full-hd-hdmi-dp-frameless-hqw27c200",
      1,
-     "21/12/2026",
-     "",
+     "22/12/2026",
+     "vendido por PRIME SHOCK COMERCIO ELETRONICO",
      0,
      0
     ]
@@ -3371,11 +3371,11 @@
    "TCL 25G64 25\" Mini LED 300 Hz": [
     [
      "KaBuM",
-     1079.1,
+     1034.17,
      "https://www.kabum.com.br/produto/943392/monitor-gamer-tcl-25-qd-mini-led-300hz-25g64",
      1,
-     "21/12/2026",
-     "",
+     "22/12/2026",
+     "vendido por Magalu",
      0,
      0
     ]
@@ -3386,8 +3386,8 @@
      1115.1,
      "https://www.kabum.com.br/produto/924049/monitor-gamer-curvo-agon-quad-32-aoc-wqhd-180hz-0-5ms-com-3-500-1-de-contraste-cq32g4e-57-bivolt",
      1,
-     "21/12/2026",
-     "",
+     "22/12/2026",
+     "vendido por Magalu",
      0,
      0
     ]
@@ -3398,9 +3398,9 @@
      1199.9,
      "https://www.kabum.com.br/produto/873591/monitor-gamer-curvo-husky-boreal-27-fhd-260hz-1ms-adaptive-sync-va-displayport-e-hdmi-hdr-hmg00627pt",
      1,
-     "21/12/2026",
+     "22/12/2026",
      "",
-     0,
+     3,
      0
     ]
    ],
@@ -3409,8 +3409,8 @@
      "KaBuM",
      1499.99,
      "https://www.kabum.com.br/produto/994947/monitor-gamer-gigabyte-27-qhd-200hz-0-5ms-ips-adaptive-sync-g-sync-freesync-premium-hdr-10-usb-c-altura-ajustavel-g27q2",
-     1,
-     "21/12/2026",
+     2,
+     "22/12/2026",
      "",
      0,
      0
@@ -3419,10 +3419,10 @@
    "AOC 25G4S 24,5\" 310 Hz": [
     [
      "KaBuM",
-     1740.25,
+     1199.99,
      "https://www.kabum.com.br/produto/909134/monitor-gamer-aoc-24-5-full-hd-310hz-0-3ms-fast-ips-g-sync-hdr-400-altura-ajustavel-preto-25g4s-p",
-     1,
-     "21/12/2026",
+     2,
+     "22/12/2026",
      "",
      0,
      0
@@ -3431,10 +3431,10 @@
    "Alienware AW2525HM 25\" 320 Hz": [
     [
      "KaBuM",
-     2499.99,
+     1999.99,
      "https://www.kabum.com.br/produto/947297/monitor-gamer-dell-alienware-25-fhd-320hz-0-5ms-ips-displayport-e-hdmi-freesync-ajuste-de-altura-preto-aw2525hm",
-     1,
-     "21/12/2026",
+     2,
+     "22/12/2026",
      "",
      0,
      0
@@ -3445,8 +3445,8 @@
      "KaBuM",
      3999.99,
      "https://www.kabum.com.br/produto/1017208/monitor-gamer-asus-rog-strix-com-mode-triple-27-4k-240hz-qhd-400hz-ou-fhd-488hz-1ms-hdr10-g-sync-usb-c-preto-xg27ucmg",
-     1,
-     "21/12/2026",
+     2,
+     "22/12/2026",
      "",
      0,
      0
@@ -3455,10 +3455,10 @@
    "Gigabyte MO27Q28G 27\" OLED 280 Hz": [
     [
      "KaBuM",
-     4999.99,
+     4599.99,
      "https://www.kabum.com.br/produto/912223/monitor-gamer-gigabyte-oled-27-qhd-280hz-0-03ms-g-sync-freesync-hdr-500-usb-c-altura-ajustavel-som-integrado-mo27q28g-sa",
-     1,
-     "21/12/2026",
+     2,
+     "22/12/2026",
      "",
      0,
      0
@@ -3469,8 +3469,8 @@
      "KaBuM",
      209.99,
      "https://www.kabum.com.br/produto/1059604/monitor-dr-office-20-pol-hd-60hz-hdmi-vga-preto-do-mn-pd20hsfb1b",
-     1,
-     "21/12/2026",
+     2,
+     "22/12/2026",
      "",
      0,
      0
@@ -3481,8 +3481,8 @@
      "KaBuM",
      465.86,
      "https://www.kabum.com.br/produto/1059605/monitor-dr-office-21-5-pol-full-hd-75hz-hdmi-vga-preto-do-mn-pd21fsfb1b",
-     1,
-     "21/12/2026",
+     2,
+     "22/12/2026",
      "",
      0,
      0
@@ -3491,11 +3491,11 @@
    "3Green 17,1\" 75 Hz (escritório)": [
     [
      "KaBuM",
-     179.0,
+     169,
      "https://www.kabum.com.br/produto/519778/monitor-3green-17-1-led-75hz-widescreen-hd-hdmi-vga-vesa-ajuste-de-inclinacao-m171whd",
      1,
-     "21/12/2026",
-     "",
+     "22/12/2026",
+     "vendido por 3green",
      0,
      0
     ]
@@ -3503,11 +3503,11 @@
    "Husky Boreal 34\" ultrawide 200 Hz": [
     [
      "KaBuM",
-     "?",
+     1549.99,
      "https://www.kabum.com.br/produto/871300/monitor-gamer-curvo-husky-boreal-34-wqhd-ultrawide-200hz-1ms-adaptive-sync-displayport-e-hdmi-hdr-hmg00234pt",
-     1,
-     "21/12/2026",
-     "preço ainda não lido",
+     2,
+     "22/12/2026",
+     "",
      0,
      0
     ]
@@ -3515,11 +3515,11 @@
    "AOC Agon U34G4C 34\" ultrawide 180 Hz": [
     [
      "KaBuM",
-     "?",
+     1899.99,
      "https://www.kabum.com.br/produto/909137/monitor-gamer-curvo-aoc-agon-34-ultrawide-wqhd-180hz-0-5ms-fast-va-adaptive-sync-altura-ajustavel-preto-u34g4c",
-     1,
-     "21/12/2026",
-     "preço ainda não lido",
+     2,
+     "22/12/2026",
+     "",
      0,
      0
     ]
@@ -3527,11 +3527,11 @@
    "LG UltraGear 27GS60F 27\" 180 Hz": [
     [
      "KaBuM",
-     "?",
+     1099.99,
      "https://www.kabum.com.br/produto/620992/monitor-gamer-lg-ultragear-27-fhd-180hz-1ms-ips-dp-e-hdmi-hdr10-freesync-g-sync-27gs60f-b",
-     1,
-     "21/12/2026",
-     "preço ainda não lido",
+     2,
+     "22/12/2026",
+     "",
      0,
      0
     ]
@@ -3539,11 +3539,11 @@
    "Alienware AW3225QF 32\" 4K OLED 240 Hz": [
     [
      "KaBuM",
-     "?",
+     8361.88,
      "https://www.kabum.com.br/produto/534732/monitor-gamer-alienware-32-4k-qd-oled-aw3225qf",
      1,
-     "21/12/2026",
-     "preço ainda não lido",
+     "22/12/2026",
+     "vendido por DELL",
      0,
      0
     ]
@@ -3557,7 +3557,7 @@
      "https://www.kabum.com.br/produto/120508/teclado-mecanico-redragon-mitra-preto-rgb-switch-outemu-brown-k551",
      1,
      "22/12/2026",
-     "",
+     "vendido por GIGANTEC",
      0,
      0
     ]
@@ -3570,7 +3570,7 @@
      1,
      "22/12/2026",
      "",
-     0,
+     3,
      0
     ]
    ],
@@ -3579,7 +3579,7 @@
      "KaBuM",
      299.99,
      "https://www.kabum.com.br/produto/904392/teclado-magnetico-gamer-attack-shark-x65-he-rapid-trigger-8000hz-0-01ms-simple-white-branco-as-x65he-sw",
-     1,
+     2,
      "22/12/2026",
      "",
      0,
@@ -3591,7 +3591,7 @@
      "KaBuM",
      389.99,
      "https://www.kabum.com.br/produto/997952/teclado-mecanico-sem-fio-attack-shark-x820-ultra-rgb-switch-shark-star-black-x820-ultra-star-black",
-     1,
+     2,
      "22/12/2026",
      "",
      0,
@@ -3603,7 +3603,7 @@
      "KaBuM",
      399.99,
      "https://www.kabum.com.br/produto/310983/teclado-mecanico-gamer-redragon-aps-rgb-switch-redragon-blue-abnt2-preto-low-profile-k607-rgb-pt-blue-",
-     1,
+     2,
      "22/12/2026",
      "",
      0,
@@ -3615,7 +3615,7 @@
      "KaBuM",
      419.99,
      "https://www.kabum.com.br/produto/949784/teclado-sem-fio-mecanico-gamer-ajazz-ak820-pro-gasket-mount-tela-tft-rgb-tri-mode-switch-gift-amarelo-ajazz-ak820-pro-gy-gift",
-     1,
+     2,
      "22/12/2026",
      "",
      0,
@@ -3627,7 +3627,7 @@
      "KaBuM",
      429.99,
      "https://www.kabum.com.br/produto/904397/teclado-magnetico-gamer-attack-shark-x82-he-75-rapid-trigger-8000hz-0-01mm-contour-line-preto-e-cinza-as-x82he-cl",
-     1,
+     2,
      "22/12/2026",
      "",
      0,
@@ -3639,7 +3639,7 @@
      "KaBuM",
      469.99,
      "https://www.kabum.com.br/produto/904395/teclado-magnetico-gamer-attack-shark-x98-he-rapid-trigger-98-teclas-star-black-preto-as-x98he-sb",
-     1,
+     2,
      "22/12/2026",
      "",
      0,
@@ -3651,7 +3651,7 @@
      "KaBuM",
      497.17,
      "https://www.kabum.com.br/produto/1077192/teclado-gamer-logitech-g316-x-75-switches-tactile-hot-swappable-tela-led-matriz-de-pontos-rgb-lightsync-layout-us-preto-920-014182",
-     1,
+     2,
      "22/12/2026",
      "",
      0,
@@ -3663,7 +3663,7 @@
      "KaBuM",
      499.99,
      "https://www.kabum.com.br/produto/105009/teclado-mecanico-gamer-hyperx-alloy-origins-core-rgb-switch-hyperx-red-usb-tipo-c-abnt2-preto-4p5p3a2-ac4",
-     1,
+     2,
      "22/12/2026",
      "",
      0,
@@ -3673,11 +3673,11 @@
    "Rise Mode G2 Mini 60% (semi-mecânico)": [
     [
      "KaBuM",
-     "?",
+     49.99,
      "https://www.kabum.com.br/produto/506054/teclado-semi-mecanico-gamer-rise-mode-g2-mini-rgb-usb-c-layout-60-preto-rm-tg-02-b",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -3685,11 +3685,11 @@
    "Redragon Lakshmi K606 60% (marrom)": [
     [
      "KaBuM",
-     "?",
+     159.99,
      "https://www.kabum.com.br/produto/401376/teclado-gamer-redragon-lakshmi-switch-brown-layout-60-abnt2-preto-k606-og-bk-gy-pt-brown-",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -3697,11 +3697,11 @@
    "Husky Anchorage ABNT2 preto (vermelho)": [
     [
      "KaBuM",
-     "?",
+     219.99,
      "https://www.kabum.com.br/produto/538689/teclado-mecanico-gamer-husky-anchorage-full-size-rgb-switch-gateron-ef-red-abnt2-preto-htg200ptvr",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -3709,11 +3709,11 @@
    "Husky Anchorage ABNT2 branco (marrom)": [
     [
      "KaBuM",
-     "?",
+     189.99,
      "https://www.kabum.com.br/produto/538693/teclado-mecanico-gamer-husky-anchorage-full-size-rgb-switch-gateron-ef-brown-abnt2-branco-htg200brma",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -3721,11 +3721,11 @@
    "Husky Sled TKL ABNT2 (marrom)": [
     [
      "KaBuM",
-     "?",
+     239.99,
      "https://www.kabum.com.br/produto/538696/teclado-mecanico-gamer-husky-sled-tkl-preto-abnt2-rgb-switch-gateron-g-pro-brown-htg500ptma",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -3733,11 +3733,11 @@
    "Husky Nomadic sem fio ABNT2 (vermelho)": [
     [
      "KaBuM",
-     "?",
+     259.99,
      "https://www.kabum.com.br/produto/538701/teclado-sem-fio-mecanico-gamer-husky-nomadic-rgb-switch-gateron-g-pro-red-bluetooth-abnt2-preto-htg800ptvr",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -3745,11 +3745,11 @@
    "Rise Mode GM1 branco (vermelho)": [
     [
      "KaBuM",
-     "?",
+     89.99,
      "https://www.kabum.com.br/produto/506052/teclado-mecanico-gamer-rise-mode-gm1-white-rgb-switch-outemu-red-rm-tcm-gm1-wred",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -3757,11 +3757,11 @@
    "Machenike K500 B68 (vermelho)": [
     [
      "KaBuM",
-     "?",
+     179.99,
      "https://www.kabum.com.br/produto/1006036/teclado-gamer-mecanico-machenike-k500-b68-rgb-hot-swap-switch-red-abnt2-preto-jj02gb00k",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -3769,11 +3769,11 @@
    "Attack Shark X87 roxo TKL": [
     [
      "KaBuM",
-     "?",
+     179.99,
      "https://www.kabum.com.br/produto/904377/teclado-mecanico-gamer-attack-shark-x87-tkl-rgb-twilight-purple-roxo-as-x87-tw-pl",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -3781,11 +3781,11 @@
    "Razer Ornata Expert (mecha-membrana)": [
     [
      "KaBuM",
-     "?",
+     199.99,
      "https://www.kabum.com.br/produto/521046/teclado-gamer-razer-ornata-expert-retroiluminacao-rgb-mecha-membrane-preto-rz03-04470200",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -3793,11 +3793,11 @@
    "Corsair K70 Pro TKL (magnético)": [
     [
      "KaBuM",
-     "?",
+     769.99,
      "https://www.kabum.com.br/produto/722601/teclado-magnetico-gamer-corsair-k70-pro-tkl-led-rgb-switch-corsair-mgx-hall-effect-rapid-trigger-anti-ghosting-us-preto-ch-911911g-na",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -3805,11 +3805,11 @@
    "Logitech G915 X Lightspeed sem fio (marrom)": [
     [
      "KaBuM",
-     "?",
+     1089.99,
      "https://www.kabum.com.br/produto/652580/teclado-mecanico-gamer-sem-fio-logitech-g915-x-lightspeed-rgb-lightsync-usb-ou-bluetooth-switch-gl-brown-tactile-preto-920-012670",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -3819,12 +3819,12 @@
    "Attack Shark X11 sem fio, com base": [
     [
      "KaBuM",
-     299.99,
+     149.99,
      "https://www.kabum.com.br/produto/904345/mouse-gamer-sem-fio-attack-shark-x11-com-base-de-carregamento-magnetico-rgb-tri-mode-22-000-dpi-sensor-optico-paw3311-5-botoes-preto",
-     1,
-     "20/12/2026",
+     2,
+     "22/12/2026",
      "",
-     0,
+     1,
      0
     ]
    ],
@@ -3834,19 +3834,19 @@
      299.99,
      "https://www.kabum.com.br/produto/949780/mouse-gamer-sem-fio-ajazz-aj139-v2-12-000-dpi-base-de-carregamento-rgb-3-modos-branco-ajazz-mouse-aj139-v2-mc-wh",
      1,
-     "20/12/2026",
+     "22/12/2026",
      "",
-     0,
+     3,
      0
     ]
    ],
    "Razer DeathAdder Essential branco": [
     [
      "KaBuM",
-     329.99,
+     169.99,
      "https://www.kabum.com.br/produto/921180/mouse-gamer-razer-deathadder-essential-com-fio-6400-dpi-branco-rz01-03850200-r3m1",
-     1,
-     "20/12/2026",
+     2,
+     "22/12/2026",
      "",
      0,
      0
@@ -3857,8 +3857,8 @@
      "KaBuM",
      1699.99,
      "https://www.kabum.com.br/produto/1077200/mouse-gamer-sem-fio-logitech-g-pro-x3-superstrike-lightspeed-59-g-taxa-de-atualizacao-ate-8-khz-botoes-programaveis-preto-910-007877",
-     1,
-     "20/12/2026",
+     2,
+     "22/12/2026",
      "",
      0,
      0
@@ -3870,20 +3870,20 @@
      1999.99,
      "https://www.kabum.com.br/produto/998458/mouse-gamer-sem-fio-razer-viper-v4-pro-50000-dpi-ultra-leve-polling-8k-preto-rz01-05630100",
      1,
-     "20/12/2026",
+     "22/12/2026",
      "",
-     0,
+     3,
      0
     ]
    ],
    "Redragon Cobra M711": [
     [
      "KaBuM",
-     "?",
+     69.99,
      "https://www.kabum.com.br/produto/94555/mouse-gamer-redragon-cobra-chroma-rgb-12400-dpi-8-botoes-preto-m711",
-     1,
-     "20/12/2026",
-     "preço ainda não lido",
+     2,
+     "22/12/2026",
+     "",
      0,
      0
     ]
@@ -3891,11 +3891,11 @@
    "Logitech G203 Lightsync": [
     [
      "KaBuM",
-     "?",
+     109.99,
      "https://www.kabum.com.br/produto/112948/mouse-gamer-logitech-g203-lightsync-rgb-efeito-de-ondas-de-cores-6-botoes-programaveis-e-ate-8-000-dpi-preto-910-005793",
-     1,
-     "20/12/2026",
-     "preço ainda não lido",
+     2,
+     "22/12/2026",
+     "",
      0,
      0
     ]
@@ -3903,11 +3903,11 @@
    "Logitech G305 Lightspeed sem fio": [
     [
      "KaBuM",
-     "?",
+     170.99,
      "https://www.kabum.com.br/produto/97092/mouse-gamer-sem-fio-logitech-g305-lightspeed-12000-dpi-6-botoes-preto-910-005281",
-     1,
-     "20/12/2026",
-     "preço ainda não lido",
+     2,
+     "22/12/2026",
+     "",
      0,
      0
     ]
@@ -3915,11 +3915,11 @@
    "Rise Mode G2 RGB": [
     [
      "KaBuM",
-     "?",
+     29.99,
      "https://www.kabum.com.br/produto/498590/mouse-gamer-rise-mode-g2-black-rgb-6400-dpi-7-botoes-preto-rm-mg-02-fb",
-     1,
-     "20/12/2026",
-     "preço ainda não lido",
+     2,
+     "22/12/2026",
+     "",
      0,
      0
     ]
@@ -3927,11 +3927,11 @@
    "Attack Shark X11 vermelho sem fio, com base": [
     [
      "KaBuM",
-     "?",
+     169.99,
      "https://www.kabum.com.br/produto/904347/mouse-gamer-sem-fio-attack-shark-x11-com-base-de-carregamento-magnetico-rgb-tri-mode-22-000-dpi-sensor-optico-paw3311-5-botoes-vermelho",
-     1,
-     "20/12/2026",
-     "preço ainda não lido",
+     2,
+     "22/12/2026",
+     "",
      0,
      0
     ]
@@ -3939,11 +3939,11 @@
    "Attack Shark R1 sem fio": [
     [
      "KaBuM",
-     "?",
+     109.99,
      "https://www.kabum.com.br/produto/904351/mouse-gamer-sem-fio-attack-shark-r1-ultraleve-e-design-ergonomico-tri-mode-18-000-dpi-sensor-optico-paw3311-6-botoes-preto",
-     1,
-     "20/12/2026",
-     "preço ainda não lido",
+     2,
+     "22/12/2026",
+     "",
      0,
      0
     ]
@@ -3951,11 +3951,11 @@
    "Attack Shark X3 branco sem fio": [
     [
      "KaBuM",
-     "?",
+     209.99,
      "https://www.kabum.com.br/produto/904359/mouse-gamer-sem-fio-attack-shark-x3-tri-mode-26-000-dpi-sensor-optico-paw3395-6-botoes-programaveis-branco",
-     1,
-     "20/12/2026",
-     "preço ainda não lido",
+     2,
+     "22/12/2026",
+     "",
      0,
      0
     ]
@@ -3963,11 +3963,11 @@
    "Redragon Invader Pro sem fio": [
     [
      "KaBuM",
-     "?",
+     99.99,
      "https://www.kabum.com.br/produto/610298/mouse-gamer-sem-fio-redragon-invader-pro-rgb-10000-dpi-8-botoes-wireless-preto-m719rgb-pro",
-     1,
-     "20/12/2026",
-     "preço ainda não lido",
+     2,
+     "22/12/2026",
+     "",
      0,
      0
     ]
@@ -3975,11 +3975,11 @@
    "Redragon King Pro sem fio": [
     [
      "KaBuM",
-     "?",
+     199.99,
      "https://www.kabum.com.br/produto/590436/mouse-gamer-sem-fio-redragon-king-pro-26000-dpi-7-botoes-wireless-bluetooth-preto-m916-pro-1k",
-     1,
-     "20/12/2026",
-     "preço ainda não lido",
+     2,
+     "22/12/2026",
+     "",
      0,
      0
     ]
@@ -3987,11 +3987,11 @@
    "Machenike M7 Pro branco": [
     [
      "KaBuM",
-     "?",
+     39.99,
      "https://www.kabum.com.br/produto/499328/mouse-gamer-machenike-m7-pro-com-fio-12800-dpi-6-botoes-branco-jj02gl006",
-     1,
-     "20/12/2026",
-     "preço ainda não lido",
+     2,
+     "22/12/2026",
+     "",
      0,
      0
     ]
@@ -3999,11 +3999,11 @@
    "Razer DeathAdder Essential preto": [
     [
      "KaBuM",
-     "?",
+     139.99,
      "https://www.kabum.com.br/produto/506182/mouse-gamer-razer-deathadder-essential-led-verde-6400-dpi-5-botoes-preto-rz0103850100r3m1",
-     1,
-     "20/12/2026",
-     "preço ainda não lido",
+     2,
+     "22/12/2026",
+     "",
      0,
      0
     ]
@@ -4011,11 +4011,11 @@
    "Razer Basilisk V3": [
     [
      "KaBuM",
-     "?",
+     299.99,
      "https://www.kabum.com.br/produto/290829/mouse-gamer-razer-basilisk-v3-rgb-ergonomico-26k-dpi-11-botoes-preto-rz01-04000100",
-     1,
-     "20/12/2026",
-     "preço ainda não lido",
+     2,
+     "22/12/2026",
+     "",
      0,
      0
     ]
@@ -4023,11 +4023,11 @@
    "Logitech G403 Hero": [
     [
      "KaBuM",
-     "?",
+     239.99,
      "https://www.kabum.com.br/produto/102649/mouse-gamer-logitech-g403-hero-com-rgb-lightsync-6-botoes-programaveis-ajuste-de-peso-e-sensor-hero-25k-910-005631",
-     1,
-     "20/12/2026",
-     "preço ainda não lido",
+     2,
+     "22/12/2026",
+     "",
      0,
      0
     ]
@@ -4035,11 +4035,11 @@
    "Logitech G703 Lightspeed sem fio": [
     [
      "KaBuM",
-     "?",
+     379.99,
      "https://www.kabum.com.br/produto/102651/mouse-gamer-sem-fio-logitech-g703-lightspeed-rgb-lightsync-6-botoes-programaveis-hero-25k-recarregavel-compativel-powerplay-910-005639",
-     1,
-     "20/12/2026",
-     "preço ainda não lido",
+     2,
+     "22/12/2026",
+     "",
      0,
      0
     ]
@@ -4047,11 +4047,11 @@
    "Logitech G PRO X Superlight 2 rosa sem fio": [
     [
      "KaBuM",
-     "?",
+     789.99,
      "https://www.kabum.com.br/produto/495546/mouse-gamer-sem-fio-logitech-g-pro-x-superlight-2-com-lightspeed-sensor-hero-2-com-32k-dpi-e-bateria-recarregavel-rosa-magenta-910-006796",
-     1,
-     "20/12/2026",
-     "preço ainda não lido",
+     2,
+     "22/12/2026",
+     "",
      0,
      0
     ]
@@ -4059,11 +4059,11 @@
    "Corsair Scimitar Elite (17 botões)": [
     [
      "KaBuM",
-     "?",
+     329.99,
      "https://www.kabum.com.br/produto/108066/mouse-gamer-corsair-scimitar-elite-rgb-17-botoes-18000dpi-preto-ch-9304211-na",
-     1,
-     "20/12/2026",
-     "preço ainda não lido",
+     2,
+     "22/12/2026",
+     "",
      0,
      0
     ]
@@ -4075,7 +4075,7 @@
      "KaBuM",
      248.99,
      "https://www.kabum.com.br/produto/461160/headset-gamer-hyperx-cloud-stinger-2-drivers-50mm-p3-preto-519t1aa",
-     1,
+     2,
      "22/12/2026",
      "",
      0,
@@ -4089,7 +4089,7 @@
      "https://www.kabum.com.br/produto/509615/headset-gamer-redragon-zeus-pro-surround-7-1-driver-53mm-bluetooth-microfone-destacavel-preto",
      1,
      "22/12/2026",
-     "",
+     "vendido por OZECOM",
      0,
      0
     ]
@@ -4101,7 +4101,7 @@
      "https://www.kabum.com.br/produto/1054340/headset-gamer-mchose-v9-pro-7-1-fps-15ms-wireless-265g",
      1,
      "22/12/2026",
-     "",
+     "vendido por CELLFY",
      0,
      0
     ]
@@ -4111,7 +4111,7 @@
      "KaBuM",
      425.99,
      "https://www.kabum.com.br/produto/621210/headset-gamer-machenike-gx60-bluetooth-5-4-som-surround-7-1-drivers-53mm-wireless-2-4ghz-15ms-anc-48db-bateria-98hrs-led-azul-gelo-cinza",
-     1,
+     2,
      "22/12/2026",
      "",
      0,
@@ -4123,7 +4123,7 @@
      "KaBuM",
      999.99,
      "https://www.kabum.com.br/produto/985054/headset-gamer-sem-fio-jbl-quantum-650-wireless-2-4ghz-som-surround-preto-jblqtum650blk",
-     1,
+     2,
      "22/12/2026",
      "",
      0,
@@ -4133,11 +4133,11 @@
    "Husky Matilha preto": [
     [
      "KaBuM",
-     "?",
+     79.99,
      "https://www.kabum.com.br/produto/908913/headset-gamer-husky-matilha-p3-3-5mm-driver-40mm-microfone-omnidirecional-cabo-2m-165g-preto-hhg100pt",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -4145,11 +4145,11 @@
    "Husky Matilha branco": [
     [
      "KaBuM",
-     "?",
+     79.99,
      "https://www.kabum.com.br/produto/914293/headset-gamer-husky-matilha-p3-3-5mm-driver-40mm-microfone-omnidirecional-cabo-2m-165g-branco-hhg100br",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -4157,11 +4157,11 @@
    "Havit H2002D preto": [
     [
      "KaBuM",
-     "?",
+     189.99,
      "https://www.kabum.com.br/produto/102770/headset-gamer-havit-drivers-53mm-microfone-plugavel-3-5mm-pc-ps4-xbox-one-preto-hv-h2002d",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -4169,11 +4169,11 @@
    "Havit H2002D rosa": [
     [
      "KaBuM",
-     "?",
+     179.99,
      "https://www.kabum.com.br/produto/405787/headset-gamer-havit-h2002d-drivers-53mm-p3-xbox-one-e-ps4-rosa-hv-h2002p",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -4181,11 +4181,11 @@
    "Rise Mode Nova 01 RGB": [
     [
      "KaBuM",
-     "?",
+     59.99,
      "https://www.kabum.com.br/produto/938727/headset-gamer-rise-mode-nova-01-surround-7-1-drivers-de-40mm-microfone-removivel-usb-rgb-preto-rm-hs-nv-01-fb",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -4193,11 +4193,11 @@
    "Fifine H9 preto": [
     [
      "KaBuM",
-     "?",
+     229.99,
      "https://www.kabum.com.br/produto/486211/headset-gamer-fifine-h9-som-surround-7-1-usb-console-e-pc-preto-h9",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -4210,18 +4210,18 @@
      1,
      "22/12/2026",
      "preço ainda não lido",
-     0,
+     3,
      0
     ]
    ],
    "Razer BlackShark V2 X": [
     [
      "KaBuM",
-     "?",
+     299.99,
      "https://www.kabum.com.br/produto/128544/headset-gamer-razer-blackshark-v2-x-drivers-50mm-microfone-cardioide-surround-7-1-3-5-mm-preto-rz04-03240100",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -4229,11 +4229,11 @@
    "HyperX Cloud III preto e vermelho": [
     [
      "KaBuM",
-     "?",
+     399.99,
      "https://www.kabum.com.br/produto/467535/headset-gamer-hyperx-cloud-iii-dts-drivers-53mm-usb-pc-ps5-ps4-xbox-series-x-s-xbox-one-nintendo-switch-mobile-preto-e-vermelho-727a9aa",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -4241,11 +4241,11 @@
    "Attack Shark L80 Pro branco sem fio": [
     [
      "KaBuM",
-     "?",
+     219.99,
      "https://www.kabum.com.br/produto/1020027/headset-gamer-sem-fio-attack-shark-l80-pro-bluetooth-som-surround-7-1-branco-l80pro",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -4253,11 +4253,11 @@
    "Redragon Mira sem fio branco": [
     [
      "KaBuM",
-     "?",
+     299.99,
      "https://www.kabum.com.br/produto/596282/headset-gamer-sem-fio-redragon-mira-7-1-bluetooth-e-2-4ghz-setup-white-branco-h868w",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -4265,11 +4265,11 @@
    "Corsair HS55 Surround V2 branco": [
     [
      "KaBuM",
-     "?",
+     189.99,
      "https://www.kabum.com.br/produto/690576/headset-gamer-corsair-hs55-surround-v2-branco-ca-9011390-ww",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -4277,11 +4277,11 @@
    "Corsair Void Wireless V2 RGB": [
     [
      "KaBuM",
-     "?",
+     679.99,
      "https://www.kabum.com.br/produto/728815/headset-gamer-sem-fio-corsair-void-wireless-v2-rgb-bluetooth-dolby-atmos-carbon-ca-9011379-ww",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -4289,11 +4289,11 @@
    "Logitech G733 sem fio RGB": [
     [
      "KaBuM",
-     "?",
+     899.99,
      "https://www.kabum.com.br/produto/120487/headset-gamer-sem-fio-logitech-g733-7-1-dolby-surround-rgb-lightsync-blue-voice-para-pc-e-playstation-preto-981-000863",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -4301,11 +4301,11 @@
    "Logitech G PRO X 2 Lightspeed": [
     [
      "KaBuM",
-     "?",
+     1299.99,
      "https://www.kabum.com.br/produto/495541/headset-gamer-sem-fio-logitech-g-pro-x-2-lightspeed-driver-50mm-bluetooth-usb-e-3-5mm-para-pc-playstation-e-switch-preto-981-001262",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -4331,7 +4331,7 @@
      "https://www.kabum.com.br/produto/298283/mousepad-havit-pc-series-hv-mp839-preto",
      1,
      "22/12/2026",
-     "",
+     "vendido por 2NS COMERCIAL INFORMATICA",
      0,
      0
     ]
@@ -4341,7 +4341,7 @@
      "KaBuM",
      39.99,
      "https://www.kabum.com.br/produto/92982/mousepad-gamer-fortrek-mpg102-speed-grande-440x350mm-azul-73266",
-     1,
+     2,
      "22/12/2026",
      "",
      0,
@@ -4351,11 +4351,11 @@
    "Husky Black Frost Speed (90 × 40 cm)": [
     [
      "KaBuM",
-     "?",
+     29.99,
      "https://www.kabum.com.br/produto/99474/mousepad-gamer-husky-black-frost-speed-extra-grande-900x400mm-preto-hmsp002",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -4363,11 +4363,11 @@
    "Husky Black Frost Control (90 × 40 cm)": [
     [
      "KaBuM",
-     "?",
+     25.99,
      "https://www.kabum.com.br/produto/149803/mousepad-gamer-husky-gaming-black-frost-control-extra-grande-900x400mm-preto-hmsp003",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -4375,11 +4375,11 @@
    "Rise Mode RGB (90 × 30 cm)": [
     [
      "KaBuM",
-     "?",
+     39.99,
      "https://www.kabum.com.br/produto/103960/mousepad-gamer-rise-mode-rgb-estendido-900x300mm-preto-rm-mp-07-rgb",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -4387,11 +4387,11 @@
    "Rise Mode Sniper cinza (90 × 30 cm)": [
     [
      "KaBuM",
-     "?",
+     19.99,
      "https://www.kabum.com.br/produto/100632/mousepad-gamer-rise-mode-speed-sniper-estendido-900x300mm-cinza-borda-costurada-rg-mp-06-spg",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -4399,11 +4399,11 @@
    "Fortrek Speed (90 × 40 cm)": [
     [
      "KaBuM",
-     "?",
+     39.99,
      "https://www.kabum.com.br/produto/416905/mousepad-gamer-fortrek-speed-extra-grande-900x400mm-preto-mpg-104",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -4411,11 +4411,11 @@
    "HyperX Pulsefire Mat (36 × 30 cm)": [
     [
      "KaBuM",
-     "?",
+     49.99,
      "https://www.kabum.com.br/produto/371589/mousepad-gamer-hyperx-pulsefire-mat-medio-300x360mm-preto-hmpm1-m-4z7x3aa",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -4423,11 +4423,11 @@
    "HyperX Pulsefire Mat XL (90 × 42 cm)": [
     [
      "KaBuM",
-     "?",
+     109.99,
      "https://www.kabum.com.br/produto/371591/mousepad-gamer-hyperx-pulsefire-mat-extra-grande-900x420mm-preto-hmpm1-xl-4z7x5aa",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -4435,11 +4435,11 @@
    "Razer Gigantus V2 (45 × 40 cm)": [
     [
      "KaBuM",
-     "?",
+     99.99,
      "https://www.kabum.com.br/produto/117219/mousepad-gamer-razer-gigantus-v2-control-speed-grande-450x400mm-rz02-03330300-r3u1",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -4447,11 +4447,11 @@
    "Logitech G740 (46 × 40 cm)": [
     [
      "KaBuM",
-     "?",
+     149.99,
      "https://www.kabum.com.br/produto/477543/mousepad-gamer-logitech-g-g740-grande-460x400-atrito-moderado-943-000804",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -4459,11 +4459,11 @@
    "Logitech G840 (90 × 40 cm)": [
     [
      "KaBuM",
-     "?",
+     229.99,
      "https://www.kabum.com.br/produto/477544/mousepad-gamer-logitech-g-g840-extra-900x400-atrito-moderado-943-000776",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -4471,11 +4471,11 @@
    "Corsair MM100 (32 × 27 cm)": [
     [
      "KaBuM",
-     "?",
+     34.99,
      "https://www.kabum.com.br/produto/92287/mousepad-gamer-corsair-mm100-speed-pequeno-320x270mm-ch-9100020-ww",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -4487,8 +4487,8 @@
      "KaBuM",
      59.99,
      "https://www.kabum.com.br/produto/725302/microfone-gamer-de-mesa-rise-mode-elite-01-rgb-p3-usb-c-preto-rm-me-01-b",
-     1,
-     "18/12/2026",
+     2,
+     "22/12/2026",
      "",
      0,
      0
@@ -4500,8 +4500,8 @@
      88.81,
      "https://www.kabum.com.br/produto/173912/microfone-gamer-c3tech-omnidirecional-podcast-p2-mi-g100bk",
      1,
-     "18/12/2026",
-     "",
+     "22/12/2026",
+     "vendido por NET COMMERCE COMERCIO ELETRONICO LTDA",
      0,
      0
     ]
@@ -4509,10 +4509,10 @@
    "Fifine Superframe SFM2": [
     [
      "KaBuM",
-     109.99,
+     104.99,
      "https://www.kabum.com.br/produto/597002/microfone-gamer-condensador-fifine-superframe-edition-sfm2-rgb-usb-preto-sfm2",
-     1,
-     "18/12/2026",
+     2,
+     "22/12/2026",
      "",
      0,
      0
@@ -4524,8 +4524,8 @@
      138.48,
      "https://www.kabum.com.br/produto/725304/microfone-gamer-de-mesa-rise-mode-elite-04-rgb-p3-usb-c-preto-rm-me-04-b",
      1,
-     "18/12/2026",
-     "",
+     "22/12/2026",
+     "vendido por GIGANTEC",
      0,
      0
     ]
@@ -4533,10 +4533,10 @@
    "Fifine Superframe SFM1 com braço": [
     [
      "KaBuM",
-     174.99,
+     219.99,
      "https://www.kabum.com.br/produto/1003789/microfone-gamer-fifine-superframe-edition-sfm1-rgb-usb-com-braco-articulado-preto",
-     1,
-     "18/12/2026",
+     2,
+     "22/12/2026",
      "",
      0,
      0
@@ -4548,8 +4548,8 @@
      179.88,
      "https://www.kabum.com.br/produto/1039970/microfone-gamer-condensador-pcyes-volini-white-ghost-rgb-usb-mgvlnwg",
      1,
-     "18/12/2026",
-     "",
+     "22/12/2026",
+     "vendido por PREECH INFORMATICA",
      0,
      0
     ]
@@ -4559,8 +4559,8 @@
      "KaBuM",
      184.99,
      "https://www.kabum.com.br/produto/1067057/microfone-gamer-fifine-ampligame-a6neo-rgb-usb-black",
-     1,
-     "18/12/2026",
+     2,
+     "22/12/2026",
      "",
      0,
      0
@@ -4572,8 +4572,8 @@
      191.04,
      "https://www.kabum.com.br/produto/153387/microfone-gamer-redragon-seyfert-profissional-podcast-p2-com-tripe-e-pop-filter-gm100",
      1,
-     "18/12/2026",
-     "",
+     "22/12/2026",
+     "vendido por 2PLAYS",
      0,
      0
     ]
@@ -4584,8 +4584,8 @@
      197.07,
      "https://www.kabum.com.br/produto/1037349/microfone-gamer-rise-mode-elite-08-rgb-usb-c-preto-rm-me-08-b",
      1,
-     "18/12/2026",
-     "",
+     "22/12/2026",
+     "vendido por GIGANTEC",
      0,
      0
     ]
@@ -4595,8 +4595,8 @@
      "KaBuM",
      219.99,
      "https://www.kabum.com.br/produto/616046/microfone-gamer-gxtrust-234w-yunix-rgb-usb-compacto-filtro-pop-e-mudo-branco-25374",
-     1,
-     "18/12/2026",
+     2,
+     "22/12/2026",
      "",
      0,
      0
@@ -4607,8 +4607,8 @@
      "KaBuM",
      219.99,
      "https://www.kabum.com.br/produto/616047/microfone-gamer-gxtrust-234p-yunix-rgb-usb-compacto-setup-purple-roxo-25375",
-     1,
-     "18/12/2026",
+     2,
+     "22/12/2026",
      "",
      0,
      0
@@ -4620,8 +4620,8 @@
      248.99,
      "https://www.kabum.com.br/produto/994880/microfone-fifine-condensador-profissional-usb-pc-mesa-computador-notebook-gamer-preto-k669",
      1,
-     "18/12/2026",
-     "",
+     "22/12/2026",
+     "vendido por BE ONE ELETRONICOS LTDA",
      0,
      0
     ]
@@ -4629,10 +4629,10 @@
    "Fifine AmpliGame A6T com braço": [
     [
      "KaBuM",
-     254.99,
+     289.99,
      "https://www.kabum.com.br/produto/1065242/microfone-gamer-fifine-ampligame-a6t-rgb-usb-black-com-braco-articulado",
-     1,
-     "18/12/2026",
+     2,
+     "22/12/2026",
      "",
      0,
      0
@@ -4641,10 +4641,10 @@
    "Fifine AmpliGame A6T rosa com braço": [
     [
      "KaBuM",
-     254.99,
+     289.99,
      "https://www.kabum.com.br/produto/1065128/microfone-gamer-fifine-ampligame-a6t-rgb-usb-pink-com-braco-articulado",
-     1,
-     "18/12/2026",
+     2,
+     "22/12/2026",
      "",
      0,
      0
@@ -4656,8 +4656,8 @@
      319.99,
      "https://www.kabum.com.br/produto/1036150/microfone-gamer-fifine-ampligame-a8-usb-rgb-cardioide-touch-mute-para-pc-e-streaming-branco",
      1,
-     "18/12/2026",
-     "",
+     "22/12/2026",
+     "vendido por J&J",
      0,
      0
     ]
@@ -4668,8 +4668,8 @@
      359.92,
      "https://www.kabum.com.br/produto/593398/microfone-gamer-condensador-maono-dm30-rgb-em-metal-com-iluminacao",
      1,
-     "18/12/2026",
-     "",
+     "22/12/2026",
+     "vendido por BFTECH",
      0,
      0
     ]
@@ -4677,10 +4677,10 @@
    "Fifine AmpliGame AM8 branco": [
     [
      "KaBuM",
-     389.99,
+     299.99,
      "https://www.kabum.com.br/produto/592293/microfone-dinamico-gamer-fifine-ampligame-rgb-cardioide-usb-c-anti-ruido-para-streaming-branco-am8w",
-     1,
-     "18/12/2026",
+     2,
+     "22/12/2026",
      "",
      0,
      0
@@ -4689,10 +4689,10 @@
    "Fifine A8T com braço": [
     [
      "KaBuM",
-     409.98,
+     289.99,
      "https://www.kabum.com.br/produto/592296/microfone-gamer-condensador-fifine-a8t-rgb-usb-c-com-braco-articulado-preto-a8t",
-     1,
-     "18/12/2026",
+     2,
+     "22/12/2026",
      "",
      0,
      0
@@ -4703,8 +4703,8 @@
      "KaBuM",
      429.99,
      "https://www.kabum.com.br/produto/910577/microfone-dinamico-gamer-fifine-ampligame-am8prot-xlr-usb-c-rgb-touch-mute-com-braco-articulado-am8prot",
-     1,
-     "18/12/2026",
+     2,
+     "22/12/2026",
      "",
      0,
      0
@@ -4715,8 +4715,8 @@
      "KaBuM",
      479.99,
      "https://www.kabum.com.br/produto/579672/microfone-gamer-logitech-g-yeti-orb-com-rgb-lightsync-usb-plug-and-play-para-gravacao-de-conteudo-e-streaming-preto-988-000550",
-     1,
-     "18/12/2026",
+     2,
+     "22/12/2026",
      "",
      0,
      0
@@ -4728,8 +4728,8 @@
      549.99,
      "https://www.kabum.com.br/produto/631787/microfone-gamer-usb-xlr-fifine-k688-preto",
      1,
-     "18/12/2026",
-     "",
+     "22/12/2026",
+     "vendido por J&J",
      0,
      0
     ]
@@ -4740,8 +4740,8 @@
      623.48,
      "https://www.kabum.com.br/produto/564146/microfone-gamer-jbl-quantum-stream-studio-jblstrmstudioblk",
      1,
-     "18/12/2026",
-     "",
+     "22/12/2026",
+     "vendido por Bits & Bytes",
      0,
      0
     ]
@@ -4749,10 +4749,10 @@
    "Logitech G Yeti GX": [
     [
      "KaBuM",
-     999.99,
+     699.99,
      "https://www.kabum.com.br/produto/579674/microfone-condensador-gamer-logitech-g-yeti-gx-com-rgb-lightsync-usb-plug-and-play-para-gravacao-de-conteudo-e-streaming-preto-988-000568",
-     1,
-     "18/12/2026",
+     2,
+     "22/12/2026",
      "",
      0,
      0
@@ -4763,11 +4763,11 @@
    "Aitek Sigma W420": [
     [
      "KaBuM",
-     42.66,
+     42.65,
      "https://www.kabum.com.br/produto/1029672/webcam-full-hd-1080p-usb-com-microfone-aitek-sigma-w420-plug-play-para-pc-notebook-windows-mac",
      1,
      "22/12/2026",
-     "",
+     "vendido por JULISHOP",
      0,
      0
     ]
@@ -4775,11 +4775,11 @@
    "Chip Sce Full HD": [
     [
      "KaBuM",
-     91.0,
+     91,
      "https://www.kabum.com.br/produto/293364/webcam-chip-sce-fullhd-1080p-30fps",
      1,
      "22/12/2026",
-     "",
+     "vendido por ZOING BRASIL",
      0,
      0
     ]
@@ -4791,7 +4791,7 @@
      "https://www.kabum.com.br/produto/150375/webcam-wb-100bk-c3tech-1080p-full-hd-usb2-0-2mp-30-fps-407040250100",
      1,
      "22/12/2026",
-     "",
+     "vendido por BFTECH",
      0,
      0
     ]
@@ -4803,7 +4803,7 @@
      "https://www.kabum.com.br/produto/357581/webcam-intelbras-cam-hd-720p-preto-4290721",
      1,
      "22/12/2026",
-     "",
+     "vendido por INOVACAO INFORMATICA COMERCIO",
      0,
      0
     ]
@@ -4815,7 +4815,7 @@
      "https://www.kabum.com.br/produto/726103/camera-webcam-c3tech-qhd-2k-wb-200bk",
      1,
      "22/12/2026",
-     "",
+     "vendido por BFTECH",
      0,
      0
     ]
@@ -4827,7 +4827,7 @@
      "https://www.kabum.com.br/produto/887762/camera-webcam-ugreen-hd-1080p-30fps-preto-cinza",
      1,
      "22/12/2026",
-     "",
+     "vendido por BFTECH",
      0,
      0
     ]
@@ -4839,7 +4839,7 @@
      "https://www.kabum.com.br/produto/987522/webcam-pcyes-raza-fhd-04-full-hd-1080p-com-microfone-rzfull-hd04",
      1,
      "22/12/2026",
-     "",
+     "vendido por Infotech Campinas",
      0,
      0
     ]
@@ -4851,7 +4851,7 @@
      "https://www.kabum.com.br/produto/397360/webcam-gamer-e-streamer-redragon-fobos-2-720p-2-microfones-integrados-gw600-1",
      1,
      "22/12/2026",
-     "",
+     "vendido por BFTECH",
      0,
      0
     ]
@@ -4859,11 +4859,11 @@
    "PCYES Raza FHD-AF01 60 fps": [
     [
      "KaBuM",
-     205.0,
+     205,
      "https://www.kabum.com.br/produto/987521/webcam-pcyes-raza-fhd-af01-full-hd-1080p-60fps-foco-automatico-com-microfone-rzfull-hdaf01",
      1,
      "22/12/2026",
-     "",
+     "vendido por BAURUINFO",
      0,
      0
     ]
@@ -4875,7 +4875,7 @@
      "https://www.kabum.com.br/produto/882035/webcam-intelbras-full-hd-60-fps-wci1080p-4290060",
      1,
      "22/12/2026",
-     "",
+     "vendido por TNTINFO",
      0,
      0
     ]
@@ -4887,7 +4887,7 @@
      "https://www.kabum.com.br/produto/515929/webcam-logitech-brio-100-full-hd-grafite-960-001586",
      1,
      "22/12/2026",
-     "",
+     "vendido por BFTECH",
      0,
      0
     ]
@@ -4899,7 +4899,7 @@
      "https://www.kabum.com.br/produto/1069348/webcam-ugreen-uhd-4k-usb-a-usb-c-com-microfone-e-autofoco-cm831",
      1,
      "22/12/2026",
-     "",
+     "vendido por BERGA ELETRO",
      0,
      0
     ]
@@ -4909,7 +4909,7 @@
      "KaBuM",
      254.99,
      "https://www.kabum.com.br/produto/496105/webcam-logitech-brio-100-full-hd-30-fps-microfone-usb-a-correcao-automatica-branco-960-001615",
-     1,
+     2,
      "22/12/2026",
      "",
      0,
@@ -4921,7 +4921,7 @@
      "KaBuM",
      259.99,
      "https://www.kabum.com.br/produto/513739/webcam-rise-mode-vision-4k-30-fps-microfone-digital-usb-branco-rm-wecm-4k-w",
-     1,
+     2,
      "22/12/2026",
      "",
      0,
@@ -4935,7 +4935,7 @@
      "https://www.kabum.com.br/produto/1056485/webcam-vision-40-fortrek-4k-ultra-hd-com-ring-light-para-videochamadas",
      1,
      "22/12/2026",
-     "",
+     "vendido por OZECOM",
      0,
      0
     ]
@@ -4947,7 +4947,7 @@
      "https://www.kabum.com.br/produto/1059491/webcam-emeet-c60e-4k-usb-para-pc-autofoco-8mp-60fps-microfone-integrado-tampa-de-privacidade",
      1,
      "22/12/2026",
-     "",
+     "vendido por J&J",
      0,
      0
     ]
@@ -4957,7 +4957,7 @@
      "KaBuM",
      299.99,
      "https://www.kabum.com.br/produto/1044363/webcam-fifine-k420-1440p-2k-30-fps-com-microfone-usb-com-cobertura-de-privacidade-preto-k420",
-     1,
+     2,
      "22/12/2026",
      "",
      0,
@@ -4971,7 +4971,7 @@
      "https://www.kabum.com.br/produto/150380/webcam-logitech-full-hd-1080p-30fps-microfone-estereo-com-fio-protecao-de-privacidade-widescreen-960-001257",
      1,
      "22/12/2026",
-     "",
+     "vendido por OZECOM",
      0,
      0
     ]
@@ -4981,7 +4981,7 @@
      "KaBuM",
      429.99,
      "https://www.kabum.com.br/produto/613324/webcam-razer-kiyo-x-full-hd-30fps-preto-rz1904170100r3u",
-     1,
+     2,
      "22/12/2026",
      "",
      0,
@@ -4995,7 +4995,7 @@
      "https://www.kabum.com.br/produto/1059490/webcam-emeet-s600-4k-usb-para-pc-sensor-sony-autofoco-pdaf-60fps-2-microfones-com-tripe",
      1,
      "22/12/2026",
-     "",
+     "vendido por J&J",
      0,
      0
     ]
@@ -5007,7 +5007,7 @@
      "https://www.kabum.com.br/produto/195278/webcam-logitech-c922-full-hd-1080p-60fps-microfone-usb-tripe-incluso-960-001087",
      1,
      "22/12/2026",
-     "",
+     "vendido por BFTECH",
      0,
      0
     ]
@@ -5019,7 +5019,7 @@
      "https://www.kabum.com.br/produto/1069193/webcam-emeet-pixy-4k-usb-para-pc-ptz-camera-dupla-rastreamento-por-ia-controle-por-gestos-sensor-sony",
      1,
      "22/12/2026",
-     "",
+     "vendido por J&J",
      0,
      0
     ]
@@ -5031,7 +5031,7 @@
      "https://www.kabum.com.br/produto/612179/webcam-ultra-hd-4k-logitech-mx-brio-com-microfones-com-reducao-de-ruido-protetor-de-privacidade-e-c",
      1,
      "22/12/2026",
-     "",
+     "vendido por HD Store Oficial",
      0,
      0
     ]
@@ -5045,7 +5045,7 @@
      "https://www.kabum.com.br/produto/472965/caixa-de-som-para-computador-brazil-pc-usb-preto-bpc-d02l",
      1,
      "22/12/2026",
-     "",
+     "vendido por IOTEC",
      0,
      0
     ]
@@ -5057,7 +5057,7 @@
      "https://www.kabum.com.br/produto/174306/caixa-de-som-usb-sp-301bk-preto-c3tech",
      1,
      "22/12/2026",
-     "",
+     "vendido por BFTECH",
      0,
      0
     ]
@@ -5067,7 +5067,7 @@
      "KaBuM",
      29.99,
      "https://www.kabum.com.br/produto/1062706/caixa-de-som-xtrike-me-sk-201-rgb-2x3w-p2-usb-preto",
-     1,
+     2,
      "22/12/2026",
      "",
      0,
@@ -5081,7 +5081,7 @@
      "https://www.kabum.com.br/produto/576911/caixa-de-som-c3tech-usb-2-0-sp-40bk-6w-preta",
      1,
      "22/12/2026",
-     "",
+     "vendido por TIBURON",
      0,
      0
     ]
@@ -5091,7 +5091,7 @@
      "KaBuM",
      69.99,
      "https://www.kabum.com.br/produto/1062804/caixa-de-som-xtrike-me-sk-503-rgb-2x3w-p2-usb-preto",
-     1,
+     2,
      "22/12/2026",
      "",
      0,
@@ -5103,7 +5103,7 @@
      "KaBuM",
      89.99,
      "https://www.kabum.com.br/produto/1062799/caixa-de-som-gamer-rise-mode-laser-s2-rainbow-bluetooth-3-5mm-2x5w-preto-rm-spl-02-argb",
-     1,
+     2,
      "22/12/2026",
      "",
      0,
@@ -5117,7 +5117,7 @@
      "https://www.kabum.com.br/produto/209558/caixa-de-som-trust-2-canais-caixa-de-som-16697-mila-10watts-rms-driver-80mm",
      1,
      "22/12/2026",
-     "",
+     "vendido por Abre Alas",
      0,
      0
     ]
@@ -5129,7 +5129,7 @@
      "https://www.kabum.com.br/produto/876140/caixa-de-som-kage-gamer-redragon-preto-gs514-2-0-stereo",
      1,
      "22/12/2026",
-     "",
+     "vendido por TIBURON",
      0,
      0
     ]
@@ -5141,7 +5141,7 @@
      "https://www.kabum.com.br/produto/1022773/mini-caixa-de-som-2-1-subwoofer-rgb-11w-rms-p2-3-5mm-plug-play-grasep-d-gp304",
      1,
      "22/12/2026",
-     "",
+     "vendido por KEEDI ELETRONICOS",
      0,
      0
     ]
@@ -5149,9 +5149,9 @@
    "Multi SP172 2.1": [
     [
      "KaBuM",
-     108.0,
+     108,
      "https://www.kabum.com.br/produto/164832/caixa-de-som-2-1-subwoofer-multi-sp172-para-pc-p2-usb-energia-14w-8-3-3-rms-preto",
-     1,
+     2,
      "22/12/2026",
      "",
      0,
@@ -5165,7 +5165,7 @@
      "https://www.kabum.com.br/produto/1025127/caixa-de-som-bluetooth-2-1-subwoofer-rgb-18w-usb-aux-fm-gamer-grasep-d-gp302-bt",
      1,
      "22/12/2026",
-     "",
+     "vendido por KEEDI ELETRONICOS",
      0,
      0
     ]
@@ -5177,7 +5177,7 @@
      "https://www.kabum.com.br/produto/460456/caixa-de-som-hp-rgb-6w-usb-alto-falante-estereo-dhe-6005",
      1,
      "22/12/2026",
-     "",
+     "vendido por BFTECH",
      0,
      0
     ]
@@ -5189,7 +5189,7 @@
      "https://www.kabum.com.br/produto/728208/caixa-de-som-soundbar-multimidia-horus-10w-2-0-canais-ro843",
      1,
      "22/12/2026",
-     "",
+     "vendido por NINJA PLACE",
      0,
      0
     ]
@@ -5197,11 +5197,11 @@
    "Creative Pebble 2.0": [
     [
      "KaBuM",
-     259.0,
+     259,
      "https://www.kabum.com.br/produto/177575/caixa-de-som-2-0-pebble-usb-tipo-a-2w-rms-preta-51mf1680aa000",
      1,
      "22/12/2026",
-     "",
+     "vendido por E-Spot",
      0,
      0
     ]
@@ -5211,7 +5211,7 @@
      "KaBuM",
      273.9,
      "https://www.kabum.com.br/produto/177806/caixa-de-som-gamer-e-subwoofer-redragon-toccata-11w-rms-rgb-usb-preto-gs700",
-     1,
+     2,
      "22/12/2026",
      "",
      0,
@@ -5225,7 +5225,7 @@
      "https://www.kabum.com.br/produto/252678/caixa-de-som-havit-gaming-series-sk205-rgb-usb-2-0-preto",
      1,
      "22/12/2026",
-     "",
+     "vendido por SNAKER BR STORE",
      0,
      0
     ]
@@ -5237,7 +5237,7 @@
      "https://www.kabum.com.br/produto/945523/caixa-de-som-2-0-edifier-r2000db-120w-rms-controle-remoto-bluetooth-optical-e-rca-acabament",
      1,
      "22/12/2026",
-     "",
+     "vendido por EDIFIER Brasil",
      0,
      0
     ]
@@ -5245,11 +5245,11 @@
    "Edifier X100B 2.1": [
     [
      "KaBuM",
-     "?",
+     379.05,
      "https://www.kabum.com.br/produto/313249/caixa-de-som-edifier-x100b-subwoofe-2-1-15w-rms-bivolt-preto",
      1,
      "22/12/2026",
-     "preço ainda não lido",
+     "vendido por EDIFIER Brasil",
      0,
      0
     ]
@@ -5257,11 +5257,11 @@
    "Edifier R1700BT 66 W": [
     [
      "KaBuM",
-     "?",
+     1567.02,
      "https://www.kabum.com.br/produto/294155/caixa-de-som-2-0-edifier-bluetooth-66w-rms-preta-r1700bt",
      1,
      "22/12/2026",
-     "preço ainda não lido",
+     "vendido por EDIFIER Brasil",
      0,
      0
     ]
@@ -5269,11 +5269,11 @@
    "Edifier QR30 branca RGB": [
     [
      "KaBuM",
-     "?",
+     616.55,
      "https://www.kabum.com.br/produto/930944/caixa-de-som-bluetooth-5-4-30w-rms-painel-rgb-em-3d-bivolt-edifier-qr30-branco",
      1,
      "22/12/2026",
-     "preço ainda não lido",
+     "vendido por EDIFIER Brasil",
      0,
      0
     ]
@@ -5287,7 +5287,7 @@
      "https://www.kabum.com.br/produto/503403/controle-joystick-gamer-knup-analogico-pc-e-computador-com-fio-usb",
      1,
      "22/12/2026",
-     "",
+     "vendido por CELLFY",
      0,
      0
     ]
@@ -5297,7 +5297,7 @@
      "KaBuM",
      73.89,
      "https://www.kabum.com.br/produto/943579/controle-com-fio-compativel-com-xbox-360-joystick-modelo-ykq-122-cor-preto",
-     1,
+     2,
      "22/12/2026",
      "",
      0,
@@ -5311,7 +5311,7 @@
      "https://www.kabum.com.br/produto/1087888/joystick-gamer-kp-cn700-com-fio-usb-vibracao-e-controle-de-movimento-para-pc-android-switch-e-ps3",
      1,
      "22/12/2026",
-     "",
+     "vendido por SHURA LOJA",
      0,
      0
     ]
@@ -5323,7 +5323,7 @@
      "https://www.kabum.com.br/produto/1087558/easysmx-x05-controle-gamer-sem-fio-pc-branco-vg-c507",
      1,
      "22/12/2026",
-     "",
+     "vendido por MANLAI COMERCIO VAREJISTA",
      0,
      0
     ]
@@ -5333,7 +5333,7 @@
      "KaBuM",
      179.9,
      "https://www.kabum.com.br/produto/761443/controle-husky-hunter-sem-fio-compativel-com-pc-android-ios-24-botoes-programaveis-rgb-preto-hjk002pt",
-     1,
+     2,
      "22/12/2026",
      "",
      0,
@@ -5347,7 +5347,7 @@
      "https://www.kabum.com.br/produto/1037356/controle-gamer-easysmx-x15-wukong-hall-effect-para-pc-switch",
      1,
      "22/12/2026",
-     "",
+     "vendido por MANLAI COMERCIO VAREJISTA",
      0,
      0
     ]
@@ -5355,11 +5355,11 @@
    "GameSir T3 Lite com fio": [
     [
      "KaBuM",
-     200.0,
+     200,
      "https://www.kabum.com.br/produto/1080050/gamesir-controle-gamer-t3-lite-com-fio-hall-effect-1000hz-compativel-pc-switch-android-ios-steam",
      1,
      "22/12/2026",
-     "",
+     "vendido por SHURA LOJA",
      0,
      0
     ]
@@ -5371,7 +5371,7 @@
      "https://www.kabum.com.br/produto/1049956/controle-gamer-sem-fio-rgb-compativel-com-pc-console-celular-ipega-pg-9666t",
      1,
      "22/12/2026",
-     "",
+     "vendido por KEEDI ELETRONICOS",
      0,
      0
     ]
@@ -5383,7 +5383,7 @@
      "https://www.kabum.com.br/produto/935132/controle-pxn-p5-wireless-joystick-pc-gamer-sensor-efeito-hall-usb-bluetooth-bateria-longa-duracao-preto",
      1,
      "22/12/2026",
-     "",
+     "vendido por CELLFY",
      0,
      0
     ]
@@ -5395,7 +5395,7 @@
      "https://www.kabum.com.br/produto/935131/controle-pxn-p5-wireless-joystick-pc-gamer-sensor-efeito-hall-usb-bluetooth-bateria-longa-duracao-rosa",
      1,
      "22/12/2026",
-     "",
+     "vendido por CELLFY",
      0,
      0
     ]
@@ -5405,7 +5405,7 @@
      "KaBuM",
      299.98,
      "https://www.kabum.com.br/produto/1057752/controle-gamer-ninja-sword-v2-rgb-bluetooth-pc-android-ios-switch-branco-gn-ct-swwynwv2",
-     1,
+     2,
      "22/12/2026",
      "",
      0,
@@ -5417,7 +5417,7 @@
      "KaBuM",
      325.9,
      "https://www.kabum.com.br/produto/887995/controle-gamer-msi-force-gc30-v2-usb-2-0-pc-e-android-branco-forcegc30v2_w",
-     1,
+     2,
      "22/12/2026",
      "",
      0,
@@ -5429,7 +5429,7 @@
      "KaBuM",
      375.9,
      "https://www.kabum.com.br/produto/887997/controle-gamer-sem-fio-msi-force-gc300-wireless-2-4ghz-bluetooth-usb2-0-tipo-c-pc-e-android-preto-forcegc300w",
-     1,
+     2,
      "22/12/2026",
      "",
      0,
@@ -5441,7 +5441,7 @@
      "KaBuM",
      557.07,
      "https://www.kabum.com.br/produto/1080805/controle-sem-fio-sony-dualsense-edicao-limitada-gran-turismo-ps5-pc-bluetooth-usb-c-1000056957",
-     1,
+     2,
      "22/12/2026",
      "",
      0,
@@ -5455,7 +5455,7 @@
      "https://www.kabum.com.br/produto/873372/scuf-controle-para-video-game-sem-fio-envision-pro-para-pc-cinza-aco-601-178-03-102-na",
      1,
      "22/12/2026",
-     "",
+     "vendido por New York Shop",
      0,
      0
     ]
@@ -5463,11 +5463,11 @@
    "Xbox sem fio, com cabo USB-C": [
     [
      "KaBuM",
-     "?",
+     399,
      "https://www.kabum.com.br/produto/211845/controle-sem-fio-xbox-cabo-usb-c-para-xbox-e-pc-preto-1v8-00013",
      1,
      "22/12/2026",
-     "preço ainda não lido",
+     "vendido por 25BEST-OSASCO",
      0,
      0
     ]
@@ -5475,11 +5475,11 @@
    "8BitDo Ultimate 2 sem fio branco": [
     [
      "KaBuM",
-     "?",
+     385.9,
      "https://www.kabum.com.br/produto/911321/controle-wireless-8bitdo-ultimate-2-efeito-hall-2-4g-com-dock-p-pc-e-android-branco-81he01",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -5493,7 +5493,7 @@
      "https://www.kabum.com.br/produto/1012176/cadeira-gamer-duex-spectrum-dx9025bkw-preto-e-branco",
      1,
      "22/12/2026",
-     "",
+     "vendido por Alfa Mundo Digital",
      0,
      0
     ]
@@ -5505,7 +5505,7 @@
      "https://www.kabum.com.br/produto/198118/cadeira-gamer-pelegrin-em-couro-pu-reclinavel-preta-e-vermelha-pel-3012",
      1,
      "22/12/2026",
-     "",
+     "vendido por CHINALINK",
      0,
      0
     ]
@@ -5517,7 +5517,7 @@
      "https://www.kabum.com.br/produto/1072711/cadeira-gamer-duex-infinite-boost-dx9002bkb-preto-e-azul",
      1,
      "22/12/2026",
-     "",
+     "vendido por Alfa Mundo Digital",
      0,
      0
     ]
@@ -5530,7 +5530,7 @@
      1,
      "22/12/2026",
      "",
-     0,
+     3,
      0
     ]
    ],
@@ -5539,7 +5539,7 @@
      "KaBuM",
      569.99,
      "https://www.kabum.com.br/produto/1073990/cadeira-gamer-ninja-hana-reclinavel-branca-e-rosa-gn-ch-hnr0dpwl",
-     1,
+     2,
      "22/12/2026",
      "",
      0,
@@ -5551,7 +5551,7 @@
      "KaBuM",
      849.99,
      "https://www.kabum.com.br/produto/1061361/cadeira-gamer-ninja-mewmew-pro-edition-reclinavel-3d-black-e-pink-gn-ch-mpr3dbpl",
-     1,
+     2,
      "22/12/2026",
      "",
      0,
@@ -5563,7 +5563,7 @@
      "KaBuM",
      849.99,
      "https://www.kabum.com.br/produto/1061362/cadeira-gamer-ninja-mewmew-pro-edition-reclinavel-2d-rosa-e-branco-gn-ch-mpr2dpwl",
-     1,
+     2,
      "22/12/2026",
      "",
      0,
@@ -5575,7 +5575,7 @@
      "KaBuM",
      1214.99,
      "https://www.kabum.com.br/produto/686929/cadeira-dt3-office-vita-super-h-cinza-escuro-14249-0-mesh-classe-4-2d-suporta-ate-120kg-u-unica-unica",
-     1,
+     2,
      "22/12/2026",
      "",
      0,
@@ -5587,7 +5587,7 @@
      "KaBuM",
      1835.28,
      "https://www.kabum.com.br/produto/1079804/cadeira-gamer-superframe-pegasus-reclinavel-2d-branco-e-azul-sf-ch-pgr2dwbl",
-     1,
+     2,
      "22/12/2026",
      "",
      0,
@@ -5597,11 +5597,11 @@
    "Rise Mode Z11 preta": [
     [
      "KaBuM",
-     "?",
+     529.9,
      "https://www.kabum.com.br/produto/1007914/cadeira-gamer-rise-mode-z11-ate-100kg-preta-rm-cg-z11-bk",
      1,
      "22/12/2026",
-     "preço ainda não lido",
+     "vendido por GIGANTEC",
      0,
      0
     ]
@@ -5609,11 +5609,11 @@
    "Rise Mode X06 com apoio para os pés": [
     [
      "KaBuM",
-     "?",
+     499.99,
      "https://www.kabum.com.br/produto/905277/cadeira-gamer-rise-mode-x06-angulo-ajustavel-ate-120kg-apoio-para-os-pes-retratil-preto-e-cinza-rm-cg-x06-bg",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -5621,11 +5621,11 @@
    "Husky Storm 100 preta": [
     [
      "KaBuM",
-     "?",
+     399.99,
      "https://www.kabum.com.br/produto/311424/cadeira-gamer-husky-storm-100-ate-120kg-almofadas-reclinavel-135-pu-preta-hcg100pt",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -5633,11 +5633,11 @@
    "Husky Storm 100 preta e branca": [
     [
      "KaBuM",
-     "?",
+     519.99,
      "https://www.kabum.com.br/produto/833991/cadeira-gamer-husky-storm-100-ate-120kg-almofadas-reclinavel-135-pu-preta-e-branca-hcg100ptbr",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -5645,11 +5645,11 @@
    "Husky Tempest 700 preta e vermelha": [
     [
      "KaBuM",
-     "?",
+     759.99,
      "https://www.kabum.com.br/produto/134177/cadeira-gamer-husky-tempest-700-ate-145kg-almofadas-reclinavel-150-pu-descanso-para-pes-preta-e-vermelha-hcg700ptvr",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
@@ -5657,11 +5657,11 @@
    "Husky Tempest 700 branca": [
     [
      "KaBuM",
-     "?",
+     799.99,
      "https://www.kabum.com.br/produto/134179/cadeira-gamer-husky-tempest-700-ate-145kg-almofadas-reclinavel-150-pu-descanso-para-pes-branca-hcg700br",
-     1,
+     2,
      "22/12/2026",
-     "preço ainda não lido",
+     "",
      0,
      0
     ]
